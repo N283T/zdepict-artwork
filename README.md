@@ -6,6 +6,10 @@ command-line tool that draws biomolecular structures and small molecules.
 **[Browse them all](https://n283t.github.io/zdepict/docs/artwork/)**, or read
 [artwork.md](artwork.md) here on GitHub.
 
+<table>
+<tr><td width="33%" valign="top"><a href="https://github.com/N283T/zdepict-artwork/releases/download/pdb-dots-films/the-climb.mp4"><img src="artwork/the-climb.jpg" alt="The Climb"></a><br><b>The Climb</b>: 50 years of the PDB and the Nobel Prizes on the way, a film of 3 min 19 s.</td><td width="33%" valign="top"><a href="https://github.com/N283T/zdepict-artwork/releases/download/pdb-dots-films/odd-dots.mp4"><img src="artwork/odd-dots.jpg" alt="Odd Dots"></a><br><b>Odd Dots</b>: seven odd questions about the archive, a film of 2 min 37 s.</td><td width="33%" valign="top"><a href="https://github.com/N283T/zdepict-artwork/releases/download/pdb-dots-films/from-scratch.mp4"><img src="artwork/from-scratch.jpg" alt="From Scratch"></a><br><b>From Scratch</b>: the story of designed proteins, a film of 2 min 20 s.</td></tr>
+</table>
+
 <a href="https://github.com/N283T/zdepict-artwork/releases/download/one-dot-one-structure/one-dot-one-structure.mp4"><img src="artwork/one-dot-one-structure.jpg" alt="One Dot, One Structure"></a>
 
 **One Dot, One Structure**: the PDB from 1976 to 2026, a film of 1 min 42 s in which every dot is an entry.

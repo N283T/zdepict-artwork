@@ -382,6 +382,15 @@
   "round": "round06",
   "width": 2400
  },
+ "from-scratch": {
+  "film": true,
+  "height": 1080,
+  "original": "from-scratch.mp4",
+  "release": "pdb-dots-films",
+  "seconds": 140.0,
+  "source": "scratch.js",
+  "width": 1920
+ },
  "glass-a-abyss": {
   "height": 1080,
   "html": "round04/a/src/abyss.html",
@@ -1184,6 +1193,15 @@
   "round": "round02",
   "width": 2000
  },
+ "odd-dots": {
+  "film": true,
+  "height": 1080,
+  "original": "odd-dots.mp4",
+  "release": "pdb-dots-films",
+  "seconds": 157.0,
+  "source": "odd.js",
+  "width": 1920
+ },
  "odd-fd-banner": {
   "height": 1000,
   "html": "round02/odd/src/fd-banner.html",
@@ -1671,6 +1689,15 @@
   "html": "round01/studio/src/square-aquaporin.html",
   "round": "round01",
   "width": 2000
+ },
+ "the-climb": {
+  "film": true,
+  "height": 1080,
+  "original": "the-climb.mp4",
+  "release": "pdb-dots-films",
+  "seconds": 199.0,
+  "source": "climb.js",
+  "width": 1920
  },
  "through-a-blackboard": {
   "height": 2000,
