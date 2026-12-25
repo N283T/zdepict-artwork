@@ -10,6 +10,11 @@ command-line tool that draws biomolecular structures and small molecules.
 <tr><td width="33%" valign="top"><a href="https://github.com/N283T/zdepict-artwork/releases/download/pdb-dots-films/the-climb.mp4"><img src="artwork/the-climb.jpg" alt="The Climb"></a><br><b>The Climb</b>: 50 years of the PDB and the Nobel Prizes on the way, a film of 3 min 19 s.</td><td width="33%" valign="top"><a href="https://github.com/N283T/zdepict-artwork/releases/download/pdb-dots-films/odd-dots.mp4"><img src="artwork/odd-dots.jpg" alt="Odd Dots"></a><br><b>Odd Dots</b>: seven odd questions about the archive, a film of 2 min 37 s.</td><td width="33%" valign="top"><a href="https://github.com/N283T/zdepict-artwork/releases/download/pdb-dots-films/from-scratch.mp4"><img src="artwork/from-scratch.jpg" alt="From Scratch"></a><br><b>From Scratch</b>: the story of designed proteins, a film of 2 min 20 s.</td></tr>
 </table>
 
+<table>
+<tr><td width="33%" valign="top"><a href="artwork/moss.jpg"><img src="artwork/moss.jpg" alt="Moss"></a><br>Moss</td><td width="33%" valign="top"><a href="artwork/which-way.jpg"><img src="artwork/which-way.jpg" alt="Which way"></a><br>Which way</td><td width="33%" valign="top"><a href="artwork/ice-nucleator.jpg"><img src="artwork/ice-nucleator.jpg" alt="Ice nucleator"></a><br>Ice nucleator</td></tr>
+<tr><td width="33%" valign="top"><a href="https://github.com/N283T/zdepict-artwork/releases/download/bold-2026/one-cell.mp4"><img src="artwork/one-cell.jpg" alt="Round and round one cell, a loop"></a><br>Round and round one cell, a loop</td><td width="33%" valign="top"><a href="artwork/hole-in-the-shape-of-trap.jpg"><img src="artwork/hole-in-the-shape-of-trap.jpg" alt="A hole in the shape of TRAP"></a><br>A hole in the shape of TRAP</td><td width="33%" valign="top"><a href="artwork/baby-blanket.jpg"><img src="artwork/baby-blanket.jpg" alt="Baby blanket"></a><br>Baby blanket</td></tr>
+</table>
+
 <a href="https://github.com/N283T/zdepict-artwork/releases/download/one-dot-one-structure/one-dot-one-structure.mp4"><img src="artwork/one-dot-one-structure.jpg" alt="One Dot, One Structure"></a>
 
 **One Dot, One Structure**: the PDB from 1976 to 2026, a film of 1 min 42 s in which every dot is an entry.
@@ -30,9 +35,10 @@ command-line tool that draws biomolecular structures and small molecules.
 </table>
 
 They were made by Claude Code, an AI coding agent. None of it is AI image
-generation: every molecule is drawn by zdepict from the coordinates of a public
-structure, and the layout around it is HTML and CSS. They were checked, but
-scientific errors may remain: enjoy them as art, not as a reference.
+generation: every molecule is drawn from the coordinates of a public structure,
+by zdepict unless the caption says otherwise, and the rest is HTML, CSS and
+scripts. They were checked, but scientific errors may remain: enjoy them as art,
+not as a reference.
 
 ## What is where
 
@@ -59,7 +65,8 @@ The artwork page is built by zdepict's website from this repository.
    `pieces.json`:
    `width` and `height` of the original, `release` (the tag), `original` (its
    file name there), `source` (its place in the working files) and, for a film,
-   `film` and `seconds`.
+   `film` and `seconds`, and `loop` if it should start again at its end. A piece
+   that compression would spoil is marked `exact`.
 2. Make the pictures the page shows, and zip them:
 
    ```bash

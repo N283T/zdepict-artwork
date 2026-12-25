@@ -12,6 +12,10 @@ them (<name>.png, .jpg or .mp4). For each one this writes
     <out>/thumb/<name>.webp   800 pixels wide, for the page's grid
     <out>/film/<name>.mp4     a film at 1280x720, or 864 pixels wide if upright
 
+A piece marked "exact" in pieces.json is one that compression would spoil, as
+one whose colours are equally bright or a film of noise: its picture is WebP
+without loss, and its film is copied as it is.
+
 The still of a film is artwork/<name>.jpg. Zip <out> as <tag>-web.zip, with
 full/, thumb/ and film/ at its top, and attach it to the release: the Docs
 workflow of zdepict fetches it from there. ImageMagick (magick) and ffmpeg must
@@ -19,6 +23,7 @@ be on the PATH.
 """
 
 import json
+import shutil
 import subprocess
 import sys
 from concurrent.futures import ThreadPoolExecutor
@@ -43,8 +48,12 @@ def main() -> None:
     def convert(path: Path) -> None:
         name = by_file[path.name]
         picture = path
+        exact = pieces[name].get("exact", False)
         if path.suffix == ".mp4":
             picture = REPO / "artwork" / f"{name}.jpg"
+        if path.suffix == ".mp4" and exact:
+            shutil.copyfile(path, out / "film" / path.name)
+        elif path.suffix == ".mp4":
             subprocess.run(
                 ["ffmpeg", "-v", "error", "-y", "-i", path, "-vf", FILM]
                 + ["-c:v", "libx264", "-crf", "25", "-preset", "slow"]
@@ -54,8 +63,9 @@ def main() -> None:
                 check=True,
             )
         webp = ["-define", "webp:method=6"]
+        full = ["-define", "webp:lossless=true"] if exact else ["-quality", "90"]
         subprocess.run(
-            ["magick", picture, "-quality", "90", *webp, out / "full" / f"{name}.webp"],
+            ["magick", picture, *full, *webp, out / "full" / f"{name}.webp"],
             check=True,
         )
         subprocess.run(

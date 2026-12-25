@@ -34,6 +34,13 @@
   "source": "l/src/arsenic-and-old-lace.html",
   "width": 2800
  },
+ "baby-blanket": {
+  "height": 3600,
+  "original": "baby-blanket.png",
+  "release": "bold-2026",
+  "source": "u/src/baby-blanket/",
+  "width": 2700
+ },
  "bakers-dozen": {
   "height": 2880,
   "original": "bakers-dozen.png",
@@ -54,6 +61,13 @@
   "release": "remade-2026",
   "source": "f/src/bar/",
   "width": 3000
+ },
+ "before-the-pot": {
+  "height": 1800,
+  "original": "before-the-pot.png",
+  "release": "bold-2026",
+  "source": "t/src/before-the-pot/",
+  "width": 4000
  },
  "belladonna": {
   "height": 2200,
@@ -125,6 +139,13 @@
   "source": "q/src/claw.html",
   "width": 2200
  },
+ "closing": {
+  "height": 3040,
+  "original": "closing.png",
+  "release": "bold-2026",
+  "source": "w/src/closing/",
+  "width": 2400
+ },
  "clover": {
   "height": 3000,
   "original": "clover.png",
@@ -166,6 +187,20 @@
   "release": "remade-2026",
   "source": "a/src/downstream.html",
   "width": 2400
+ },
+ "eighty-nine-couples": {
+  "height": 3560,
+  "original": "eighty-nine-couples.png",
+  "release": "bold-2026",
+  "source": "w/src/ninety/",
+  "width": 3960
+ },
+ "every-wave": {
+  "height": 3600,
+  "original": "every-wave.png",
+  "release": "bold-2026",
+  "source": "x/src/every-wave/",
+  "width": 3600
  },
  "everyday-c-hazard": {
   "height": 3000,
@@ -228,6 +263,14 @@
   "release": "remade-2026",
   "source": "a/src/flat-pack-virus.html",
   "width": 3000
+ },
+ "for-those-who-have-it": {
+  "exact": true,
+  "height": 3600,
+  "original": "for-those-who-have-it.png",
+  "release": "bold-2026",
+  "source": "t/src/green/",
+  "width": 2880
  },
  "from-inside": {
   "height": 3300,
@@ -294,6 +337,13 @@
   "source": "i/src/hammerhead/",
   "width": 3000
  },
+ "heart": {
+  "height": 2400,
+  "original": "heart.png",
+  "release": "bold-2026",
+  "source": "u/src/heart/",
+  "width": 3600
+ },
  "heavy-metal": {
   "height": 2400,
   "original": "heavy-metal.png",
@@ -309,6 +359,24 @@
   "seconds": 204.0,
   "source": "scenes/",
   "width": 1920
+ },
+ "hold-still": {
+  "exact": true,
+  "film": true,
+  "height": 1080,
+  "loop": true,
+  "original": "hold-still.mp4",
+  "release": "bold-2026",
+  "seconds": 8.0,
+  "source": "y/src/hold-still/",
+  "width": 1080
+ },
+ "hole-in-the-shape-of-trap": {
+  "height": 3000,
+  "original": "hole-in-the-shape-of-trap.png",
+  "release": "bold-2026",
+  "source": "v/src/a-hole/",
+  "width": 3000
  },
  "holliday-junction": {
   "height": 3200,
@@ -337,6 +405,13 @@
   "release": "remade-2026",
   "source": "f/src/i-must-not-misfold/",
   "width": 3200
+ },
+ "ice-nucleator": {
+  "height": 1640,
+  "original": "ice-nucleator.png",
+  "release": "bold-2026",
+  "source": "u/src/ice-nucleator/",
+  "width": 3840
  },
  "importin-to-me": {
   "height": 3000,
@@ -404,6 +479,13 @@
   "source": "b/src/leaks-by-design/",
   "width": 2300
  },
+ "less-is-worse": {
+  "height": 4000,
+  "original": "less-is-worse.png",
+  "release": "bold-2026",
+  "source": "x/src/less-is-worse/",
+  "width": 2960
+ },
  "life-class": {
   "height": 1712,
   "original": "life-class.png",
@@ -464,6 +546,13 @@
   "release": "remade-2026",
   "source": "o/src/mind-the-gap/",
   "width": 3060
+ },
+ "moss": {
+  "height": 3600,
+  "original": "moss.png",
+  "release": "bold-2026",
+  "source": "y/src/moss/",
+  "width": 2400
  },
  "nature-theobromine-chocolate-box": {
   "height": 2000,
@@ -528,6 +617,13 @@
   "source": "odd.js",
   "width": 1920
  },
+ "once-around": {
+  "height": 700,
+  "original": "once-around.png",
+  "release": "bold-2026",
+  "source": "w/src/once-around/",
+  "width": 4000
+ },
  "once-upon-a-tale": {
   "height": 3000,
   "original": "once-upon-a-tale.png",
@@ -542,6 +638,23 @@
   "source": "b/src/one-call/",
   "width": 2400
  },
+ "one-cell": {
+  "film": true,
+  "height": 1080,
+  "loop": true,
+  "original": "one-cell.mp4",
+  "release": "bold-2026",
+  "seconds": 10.0,
+  "source": "y/src/one-cell/",
+  "width": 1080
+ },
+ "one-day": {
+  "height": 640,
+  "original": "one-day.png",
+  "release": "bold-2026",
+  "source": "v/src/one-day/",
+  "width": 4000
+ },
  "one-dot-one-structure": {
   "film": true,
   "height": 1080,
@@ -551,12 +664,26 @@
   "source": "film.js",
   "width": 1920
  },
+ "one-shadow": {
+  "height": 2025,
+  "original": "one-shadow.png",
+  "release": "bold-2026",
+  "source": "v/src/one-shadow/",
+  "width": 3600
+ },
  "ouch": {
   "height": 2000,
   "original": "ouch.png",
   "release": "remade-2026",
   "source": "i/src/ouch/",
   "width": 3000
+ },
+ "part-and-counterpart": {
+  "height": 1960,
+  "original": "part-and-counterpart.png",
+  "release": "bold-2026",
+  "source": "u/src/part-and-counterpart/",
+  "width": 3967
  },
  "pentagons": {
   "height": 3400,
@@ -614,6 +741,13 @@
   "source": "j/src/rain.html",
   "width": 3400
  },
+ "reach": {
+  "height": 3648,
+  "original": "reach.png",
+  "release": "bold-2026",
+  "source": "w/src/reach/",
+  "width": 3040
+ },
  "rose-window": {
   "height": 3000,
   "original": "rose-window.png",
@@ -634,6 +768,13 @@
   "release": "remade-2026",
   "source": "e/src/safety-match/",
   "width": 3000
+ },
+ "salt-plain": {
+  "height": 1250,
+  "original": "salt-plain.png",
+  "release": "bold-2026",
+  "source": "u/src/salt-plain/",
+  "width": 4000
  },
  "say-no": {
   "height": 2000,
@@ -736,12 +877,26 @@
   "source": "r/src/sputnik.html",
   "width": 2100
  },
+ "stripes": {
+  "height": 3500,
+  "original": "stripes.png",
+  "release": "bold-2026",
+  "source": "t/src/stripes/",
+  "width": 2800
+ },
  "take-your-time": {
   "height": 2600,
   "original": "take-your-time.png",
   "release": "remade-2026",
   "source": "m/src/take-your-time/",
   "width": 2600
+ },
+ "test-strip": {
+  "height": 3600,
+  "original": "test-strip.png",
+  "release": "bold-2026",
+  "source": "v/src/test-strip/",
+  "width": 1800
  },
  "that-smell-after-rain": {
   "height": 3000,
@@ -759,6 +914,13 @@
   "source": "climb.js",
   "width": 1920
  },
+ "the-hole-in-the-water": {
+  "height": 3100,
+  "original": "the-hole-in-the-water.png",
+  "release": "bold-2026",
+  "source": "w/src/hole/",
+  "width": 4000
+ },
  "the-kiss": {
   "height": 3000,
   "original": "the-kiss.png",
@@ -772,6 +934,27 @@
   "release": "remade-2026",
   "source": "l/src/the-pea.html",
   "width": 2400
+ },
+ "the-seam": {
+  "height": 3000,
+  "original": "the-seam.png",
+  "release": "bold-2026",
+  "source": "t/src/seam/",
+  "width": 3000
+ },
+ "the-way-out": {
+  "height": 1334,
+  "original": "the-way-out.png",
+  "release": "bold-2026",
+  "source": "x/src/the-way-out/",
+  "width": 4000
+ },
+ "thirteen-holds-still": {
+  "height": 3240,
+  "original": "thirteen-holds-still.png",
+  "release": "bold-2026",
+  "source": "t/src/thirteen/",
+  "width": 3600
  },
  "three-fingers": {
   "height": 2600,
@@ -820,6 +1003,16 @@
   "source": "h/src/two-by-two.html",
   "width": 3200
  },
+ "two-jumpers": {
+  "film": true,
+  "height": 1080,
+  "loop": true,
+  "original": "two-jumpers.mp4",
+  "release": "bold-2026",
+  "seconds": 10.0,
+  "source": "y/src/two-jumpers/",
+  "width": 1080
+ },
  "vase": {
   "height": 2800,
   "original": "vase.png",
@@ -827,12 +1020,27 @@
   "source": "o/src/vase/",
   "width": 2800
  },
+ "visual-purple": {
+  "height": 3000,
+  "original": "visual-purple.png",
+  "release": "bold-2026",
+  "source": "x/src/visual-purple/",
+  "width": 3000
+ },
  "wait-for-gfp": {
   "height": 4200,
   "original": "wait-for-gfp.png",
   "release": "remade-2026",
   "source": "a/src/wait-for-gfp.html",
   "width": 2200
+ },
+ "wait-until-dark": {
+  "exact": true,
+  "height": 3600,
+  "original": "wait-until-dark.png",
+  "release": "bold-2026",
+  "source": "v/src/wait-until-dark/",
+  "width": 2700
  },
  "waterfall": {
   "height": 3200,
@@ -848,12 +1056,26 @@
   "source": "k/src/whale.html",
   "width": 3600
  },
+ "what-it-said": {
+  "height": 2800,
+  "original": "what-it-said.png",
+  "release": "bold-2026",
+  "source": "x/src/what-it-said/",
+  "width": 4000
+ },
  "wheel-of-death": {
   "height": 3000,
   "original": "wheel-of-death.png",
   "release": "remade-2026",
   "source": "c/src/wheel-of-death/",
   "width": 2000
+ },
+ "which-way": {
+  "height": 2700,
+  "original": "which-way.png",
+  "release": "bold-2026",
+  "source": "y/src/which-way/",
+  "width": 3600
  },
  "which-way-is-up": {
   "height": 3000,
