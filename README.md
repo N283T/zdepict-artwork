@@ -1,0 +1,58 @@
+# zdepict-artwork
+
+Pictures and films made with [zdepict](https://github.com/N283T/zdepict), a
+command-line tool that draws biomolecular structures and small molecules.
+
+**[Browse them all](https://n283t.github.io/zdepict/docs/artwork/)**, or read
+[artwork.md](artwork.md) here on GitHub.
+
+<table>
+<tr><td width="33%" valign="top"><a href="https://github.com/N283T/zdepict-artwork/releases/download/christmas-2026/xmas-film-every-year.mp4"><img src="artwork/xmas-film-every-year.jpg" alt="Every year."></a><br>Every year.</td><td width="33%" valign="top"><a href="https://github.com/N283T/zdepict-artwork/releases/download/christmas-2026/xmas-film-socks.mp4"><img src="artwork/xmas-film-socks.jpg" alt="Socks"></a><br>Socks</td><td width="33%" valign="top"><a href="https://github.com/N283T/zdepict-artwork/releases/download/christmas-2026/xmas-film-the-x-in-xmas.mp4"><img src="artwork/xmas-film-the-x-in-xmas.jpg" alt="The X in Xmas"></a><br>The X in Xmas</td></tr>
+<tr><td width="33%" valign="top"><a href="artwork/xmas-robin.jpg"><img src="artwork/xmas-robin.jpg" alt="A Robin, Made of Robin"></a><br>A Robin, Made of Robin</td><td width="33%" valign="top"><a href="artwork/xmas-advent-wreath.jpg"><img src="artwork/xmas-advent-wreath.jpg" alt="Advent Wreath"></a><br>Advent Wreath</td><td width="33%" valign="top"><a href="artwork/xmas-the-twelve-folds.jpg"><img src="artwork/xmas-the-twelve-folds.jpg" alt="The Twelve Folds of Christmas"></a><br>The Twelve Folds of Christmas</td></tr>
+<tr><td width="33%" valign="top"><a href="artwork/xmas-arcimboldo-santa.jpg"><img src="artwork/xmas-arcimboldo-santa.jpg" alt="Arcimboldo Santa"></a><br>Arcimboldo Santa</td><td width="33%" valign="top"><a href="artwork/xmas-jumper.jpg"><img src="artwork/xmas-jumper.jpg" alt="The Christmas Jumper"></a><br>The Christmas Jumper</td><td width="33%" valign="top"><a href="artwork/xmas-stuck.jpg"><img src="artwork/xmas-stuck.jpg" alt="Stuck!"></a><br>Stuck!</td></tr>
+</table>
+
+They were made by Claude Code, an AI coding agent. None of it is AI image
+generation: every molecule is drawn by zdepict from the coordinates of a public
+structure, and the layout around it is HTML and CSS. They were checked, but
+scientific errors may remain: enjoy them as art, not as a reference.
+
+## What is where
+
+| | |
+|---|---|
+| [artwork.md](artwork.md) | every piece with its caption, in sections |
+| `artwork/` | a small JPEG of each piece, and a still of each film |
+| `pieces.json` | size of each piece, and the release that holds its original |
+| [Releases](https://github.com/N283T/zdepict-artwork/releases) | full-size originals, films and working files, one release per set |
+
+The originals and working files of the pieces older than this repository are in
+two releases of zdepict:
+[artwork-originals](https://github.com/N283T/zdepict/releases/tag/artwork-originals)
+and
+[artwork-2026-12](https://github.com/N283T/zdepict/releases/tag/artwork-2026-12).
+
+## Adding a set
+
+The artwork page is built by zdepict's website from this repository.
+
+1. Put a small JPEG of each piece in `artwork/`, a table cell for it in
+   `artwork.md` (each `##` heading is a section of the page) and an entry in
+   `pieces.json`:
+   `width` and `height` of the original, `release` (the tag), `original` (its
+   file name there), `source` (its place in the working files) and, for a film,
+   `film` and `seconds`.
+2. Make the pictures the page shows, and zip them:
+
+   ```bash
+   uv run scripts/web_pictures.py <folder of originals> <out>
+   (cd <out> && zip -r -0 ../<tag>-web.zip full thumb film)
+   ```
+
+3. Make a release named `<tag>` with the originals, `<tag>-web.zip` and
+   `<tag>-sources.zip`.
+4. Run the Docs workflow of zdepict, which builds the page again.
+
+## Licence
+
+[CC BY 4.0](LICENSE.md): reuse them, commercially too, with credit to zdepict.
