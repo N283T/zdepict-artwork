@@ -1226,6 +1226,15 @@
   "round": "round02",
   "width": 1290
  },
+ "one-dot-one-structure": {
+  "film": true,
+  "height": 1080,
+  "original": "one-dot-one-structure.mp4",
+  "release": "one-dot-one-structure",
+  "seconds": 102.0,
+  "source": "film.js",
+  "width": 1920
+ },
  "pocket-fit-check-blueprint": {
   "height": 2000,
   "html": "round02/pocket/src/fit-check-blueprint.html",

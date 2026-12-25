@@ -13,6 +13,14 @@ The first pictures, with how they were made, are on the [posters page](https://n
 > remain. The pieces are meant to be enjoyed as art; please do not use them
 > as a reference.
 
+## The PDB in dots: a film
+
+A minute and three quarters in which one dot is one structure. The picture links to the film (MP4, 197 MB); the artwork page plays a smaller copy.
+
+<table>
+<tr><td width="33%" valign="top"><a href="https://github.com/N283T/zdepict-artwork/releases/download/one-dot-one-structure/one-dot-one-structure.mp4"><img src="artwork/one-dot-one-structure.jpg" alt="One Dot, One Structure"></a><br><b>One Dot, One Structure</b><br>film, landscape, 1 min 42 s, with sound<br><sub>Every dot is an entry of the PDB: 264,433 of them, each at its own release date, method and resolution, as of 16 December 2026 and without integrative models. Counted with <a href="https://github.com/N283T/zmine">zmine</a>. The colours are the methods: X-ray blue, electron microscopy orange, NMR yellow. Myoglobin 1mbn; ribosome 4ug0, in dots as wide as the median resolution of each year; at one scale: haemoglobin 4hhb, GroEL 1aon, ribosome 4ug0, HIV-1 capsid 3j3q and Faustovirus capsid 5j7v, the last two as beads computed from their atoms; main protease 6lu7, spike 6vxx, HLA with β2-microglobulin 1hhk, lysozymes 2lyz and 2lzm, carbonic anhydrase II 1ca2, with counts by UniProt entry from SIFTS. The virus at the end is cowpea mosaic virus, 1ny7: its 264,420 atoms are drawn by custom code, one per dot, and the colours on it are those of the dots, not of its proteins.</sub></td><td width="33%"></td><td width="33%"></td></tr>
+</table>
+
 ## The history of structural biology: a film
 
 Three and a half minutes, from the first X-ray pattern of a crystal to 200 million predicted structures, told by animation. The picture links to the film (MP4, 186 MB); the artwork page plays a smaller copy.

@@ -6,6 +6,10 @@ command-line tool that draws biomolecular structures and small molecules.
 **[Browse them all](https://n283t.github.io/zdepict/docs/artwork/)**, or read
 [artwork.md](artwork.md) here on GitHub.
 
+<a href="https://github.com/N283T/zdepict-artwork/releases/download/one-dot-one-structure/one-dot-one-structure.mp4"><img src="artwork/one-dot-one-structure.jpg" alt="One Dot, One Structure"></a>
+
+**One Dot, One Structure**: the PDB from 1976 to 2026, a film of 1 min 42 s in which every dot is an entry.
+
 <a href="https://github.com/N283T/zdepict-artwork/releases/download/structural-biology-history/history-film.mp4"><img src="artwork/history-film.jpg" alt="A History of Seeing Molecules"></a>
 
 **A History of Seeing Molecules**: structural biology from 1912 to 2022, a film of 3 min 24 s.
