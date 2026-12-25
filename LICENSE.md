@@ -28,6 +28,7 @@ Not covered:
   `scripts/` here.
 
 The pieces were made by Claude Code, an AI coding agent, with zdepict. None of
-it is AI image generation: the molecules are drawn by zdepict from public
-structures, and the layout is HTML and CSS. They were checked, but scientific
-errors may remain: they are meant as art, not as a reference.
+it is AI image generation: the molecules are drawn from public structures, by
+zdepict unless a caption says otherwise, and the layout is HTML and CSS. They
+were checked, but scientific errors may remain: they are meant as art, not as a
+reference.

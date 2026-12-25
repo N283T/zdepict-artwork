@@ -48,6 +48,7 @@ def main() -> None:
             subprocess.run(
                 ["ffmpeg", "-v", "error", "-y", "-i", path, "-vf", FILM]
                 + ["-c:v", "libx264", "-crf", "25", "-preset", "slow"]
+                + ["-maxrate", "3M", "-bufsize", "6M"]
                 + ["-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "96k"]
                 + ["-movflags", "+faststart", out / "film" / f"{name}.mp4"],
                 check=True,

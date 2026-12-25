@@ -7,11 +7,19 @@ The first pictures, with how they were made, are on the [posters page](https://n
 
 > [!NOTE]
 > These pieces were made by Claude Code, an AI coding agent, with zdepict.
-> None of it is AI image generation: every molecule is drawn by zdepict from
-> the coordinates of a public structure, and the layout around it is HTML and
-> CSS. The numbers and captions were checked, but scientific errors may
+> None of it is AI image generation: every molecule is drawn from the
+> coordinates of a public structure, by zdepict unless the caption says
+> otherwise, and the layout around it is HTML and CSS. The numbers and captions were checked, but scientific errors may
 > remain. The pieces are meant to be enjoyed as art; please do not use them
 > as a reference.
+
+## The history of structural biology: a film
+
+Three and a half minutes, from the first X-ray pattern of a crystal to 200 million predicted structures, told by animation. The picture links to the film (MP4, 186 MB); the artwork page plays a smaller copy.
+
+<table>
+<tr><td width="33%" valign="top"><a href="https://github.com/N283T/zdepict-artwork/releases/download/structural-biology-history/history-film.mp4"><img src="artwork/history-film.jpg" alt="A History of Seeing Molecules"></a><br><b>A History of Seeing Molecules</b><br>film, landscape, 3 min 24 s, with sound<br><sub>Each era is drawn in its own medium. Myoglobin 1mbn, 1a6m; pepsin 5pep; DNA 1bna; haemoglobin 4hhb, 1hho; lysozyme 1hew, 2lyz; the seven of 1971: 5cpa, 2cha, 1cyo, 2lhb, 6ldh, 1sbt, 4pti (some are later entries of the same proteins); triose phosphate isomerase 1tim; tomato bushy stunt virus 2tbv; reaction centre 1prc; F1-ATPase 1bmf, 1e79; actin 6djo; potassium channel 1bl8; ribosome 7st6 (a 2022 entry), 3jbu, and 4v5d in the closing ring; cold shock protein 1mjc; nucleosome 1aoi; lipids 2b6o; bacteriorhodopsin 1brd; TRPV1 3j5p; apoferritin 7a4m; SARS-CoV-2 spike 6vsb; antibodies 1igt, placed after 6xdg and 7l2e; AlphaFold DB models of human proteins, among them Q15370 and P02144 (myoglobin). zdepict drew most of the molecules and made the solid shapes of the machines of 1978 to 2000; custom code lit and moved those, and drew the steel rods, the green screen, the single atoms and everything that is not a molecule, from the same coordinates where there are any. A dramatised history: the density maps are calculated from the models, the X-ray patterns are calculated or partly invented, the punched cards are an invention, and machines from different organisms share one stage.</sub></td></tr>
+</table>
 
 ## Christmas: the films
 

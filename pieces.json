@@ -580,6 +580,15 @@
   "round": "round02",
   "width": 1920
  },
+ "history-film": {
+  "film": true,
+  "height": 1080,
+  "original": "history-film.mp4",
+  "release": "structural-biology-history",
+  "seconds": 204.0,
+  "source": "scenes/",
+  "width": 1920
+ },
  "ink-a-billboard": {
   "height": 2000,
   "html": "round08/a/src/billboard.html",

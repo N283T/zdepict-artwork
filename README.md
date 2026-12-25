@@ -6,6 +6,10 @@ command-line tool that draws biomolecular structures and small molecules.
 **[Browse them all](https://n283t.github.io/zdepict/docs/artwork/)**, or read
 [artwork.md](artwork.md) here on GitHub.
 
+<a href="https://github.com/N283T/zdepict-artwork/releases/download/structural-biology-history/history-film.mp4"><img src="artwork/history-film.jpg" alt="A History of Seeing Molecules"></a>
+
+**A History of Seeing Molecules**: structural biology from 1912 to 2022, a film of 3 min 24 s.
+
 <table>
 <tr><td width="33%" valign="top"><a href="https://github.com/N283T/zdepict-artwork/releases/download/christmas-2026/xmas-film-every-year.mp4"><img src="artwork/xmas-film-every-year.jpg" alt="Every year."></a><br>Every year.</td><td width="33%" valign="top"><a href="https://github.com/N283T/zdepict-artwork/releases/download/christmas-2026/xmas-film-socks.mp4"><img src="artwork/xmas-film-socks.jpg" alt="Socks"></a><br>Socks</td><td width="33%" valign="top"><a href="https://github.com/N283T/zdepict-artwork/releases/download/christmas-2026/xmas-film-the-x-in-xmas.mp4"><img src="artwork/xmas-film-the-x-in-xmas.jpg" alt="The X in Xmas"></a><br>The X in Xmas</td></tr>
 <tr><td width="33%" valign="top"><a href="artwork/xmas-robin.jpg"><img src="artwork/xmas-robin.jpg" alt="A Robin, Made of Robin"></a><br>A Robin, Made of Robin</td><td width="33%" valign="top"><a href="artwork/xmas-advent-wreath.jpg"><img src="artwork/xmas-advent-wreath.jpg" alt="Advent Wreath"></a><br>Advent Wreath</td><td width="33%" valign="top"><a href="artwork/xmas-the-twelve-folds.jpg"><img src="artwork/xmas-the-twelve-folds.jpg" alt="The Twelve Folds of Christmas"></a><br>The Twelve Folds of Christmas</td></tr>
