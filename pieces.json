@@ -1,325 +1,170 @@
 {
- "afield-a-glass-room": {
-  "height": 3200,
-  "html": "round05/a/src/glass-room.html",
-  "round": "round05",
-  "width": 2400
+ "ace-two-of-hearts": {
+  "height": 2800,
+  "original": "ace-two-of-hearts.png",
+  "release": "remade-2026",
+  "source": "c/src/ace-two-of-hearts/",
+  "width": 2000
  },
- "afield-a-length-and-confidence": {
-  "height": 2000,
-  "html": "round05/a/src/length-and-confidence.html",
-  "round": "round05",
-  "width": 3000
- },
- "afield-a-light-painting": {
-  "height": 2796,
-  "round": "round05",
-  "width": 1290
- },
- "afield-a-match-ball": {
-  "height": 3200,
-  "html": "round05/a/src/match-ball.html",
-  "round": "round05",
-  "width": 2400
- },
- "afield-b-approach-radar": {
+ "achoo": {
   "height": 2400,
-  "html": "round05/b/src/approach-radar.html",
-  "round": "round05",
+  "original": "achoo.png",
+  "release": "remade-2026",
+  "source": "c/src/achoo/",
   "width": 2400
  },
- "afield-b-curling-house": {
-  "height": 2000,
-  "html": "round05/b/src/curling-house.html",
-  "round": "round05",
-  "width": 3000
- },
- "afield-b-yardage-book": {
-  "height": 2700,
-  "html": "round05/b/src/yardage-book.html",
-  "round": "round05",
-  "width": 1800
- },
- "afield-c-iris": {
-  "height": 2000,
-  "html": "round05/c/src/iris.html",
-  "round": "round05",
-  "width": 2000
- },
- "afield-c-nine-metals": {
-  "height": 3200,
-  "html": "round05/c/src/nine-metals.html",
-  "round": "round05",
-  "width": 2400
- },
- "afield-c-ribbon-final": {
-  "height": 2000,
-  "html": "round05/c/src/ribbon-final.html",
-  "round": "round05",
-  "width": 3000
- },
- "afield-d-fan-deck": {
-  "height": 3200,
-  "html": "round05/d/src/fan-deck.html",
-  "round": "round05",
-  "width": 2400
- },
- "afield-d-igloo": {
-  "height": 2000,
-  "html": "round05/d/src/igloo.html",
-  "round": "round05",
-  "width": 3000
- },
- "afield-d-pizzeria": {
-  "height": 3200,
-  "html": "round05/d/src/pizzeria.html",
-  "round": "round05",
-  "width": 2400
- },
- "afield-e-fly-plate": {
-  "height": 3200,
-  "html": "round05/e/src/fly-plate.html",
-  "round": "round05",
-  "width": 2400
- },
- "afield-e-mineral-drawer": {
-  "height": 2000,
-  "html": "round05/e/src/mineral-drawer.html",
-  "round": "round05",
-  "width": 3000
- },
- "afield-e-movement": {
-  "height": 2000,
-  "html": "round05/e/src/movement.html",
-  "round": "round05",
-  "width": 2000
- },
- "afield-f-assembly-instructions": {
-  "height": 3200,
-  "html": "round05/f/src/assembly-instructions.html",
-  "round": "round05",
-  "width": 2400
- },
- "afield-f-kite-day": {
-  "height": 3200,
-  "html": "round05/f/src/kite-day.html",
-  "round": "round05",
-  "width": 2400
- },
- "afield-f-side-a": {
+ "all-carbs": {
   "height": 2400,
-  "html": "round05/f/src/side-a.html",
-  "round": "round05",
+  "original": "all-carbs.png",
+  "release": "remade-2026",
+  "source": "k/src/carbs.html",
+  "width": 3200
+ },
+ "aquarius": {
+  "height": 2800,
+  "original": "aquarius.png",
+  "release": "remade-2026",
+  "source": "h/src/aquarius.html",
+  "width": 2800
+ },
+ "arsenic-and-old-lace": {
+  "height": 2800,
+  "original": "arsenic-and-old-lace.png",
+  "release": "remade-2026",
+  "source": "l/src/arsenic-and-old-lace.html",
+  "width": 2800
+ },
+ "bakers-dozen": {
+  "height": 2880,
+  "original": "bakers-dozen.png",
+  "release": "remade-2026",
+  "source": "a/src/bakers-dozen.html",
   "width": 2400
  },
- "afield-f-spot-the-difference": {
-  "height": 2000,
-  "html": "round05/f/src/spot-the-difference.html",
-  "round": "round05",
-  "width": 3000
- },
- "cute-badge-caffeine": {
-  "height": 2000,
-  "html": "round01/cute/src/badge-caffeine.html",
-  "round": "round01",
-  "width": 2000
- },
- "cute-banner-the-twenty": {
-  "height": 1000,
-  "html": "round01/cute/src/banner-the-twenty.html",
-  "round": "round01",
-  "width": 3000
- },
- "cute-bookmark-collagen": {
-  "height": 2400,
-  "html": "round01/cute/src/bookmark-collagen.html",
-  "round": "round01",
-  "width": 600
- },
- "cute-coaster-capsid": {
-  "height": 2000,
-  "html": "round01/cute/src/coaster-capsid.html",
-  "round": "round01",
-  "width": 2000
- },
- "cute-molecule-of-the-day-capsaicin": {
-  "height": 2000,
-  "html": "round01/cute/src/molecule-of-the-day-capsaicin.html",
-  "round": "round01",
-  "width": 2000
- },
- "cute-pattern-neurotransmitters": {
-  "height": 2000,
-  "html": "round01/cute/src/pattern-neurotransmitters.html",
-  "round": "round01",
-  "width": 2000
- },
- "cute-postcard-sweet-wishes": {
-  "height": 1200,
-  "html": "round01/cute/src/postcard-sweet-wishes.html",
-  "round": "round01",
-  "width": 1800
- },
- "cute-slide-meet-the-molecules": {
-  "height": 1080,
-  "html": "round01/cute/src/slide-meet-the-molecules.html",
-  "round": "round01",
-  "width": 1920
- },
- "cute-sticker-sheet": {
-  "height": 2000,
-  "html": "round01/cute/src/sticker-sheet.html",
-  "round": "round01",
-  "width": 2000
- },
- "cute-wallpaper-groel": {
-  "height": 2796,
-  "html": "round01/cute/src/wallpaper-groel.html",
-  "round": "round01",
-  "width": 1290
- },
- "draft-atp-synthase-sheet": {
-  "height": 3200,
-  "html": "round01/draft/src/atp-synthase-sheet.html",
-  "round": "round01",
-  "width": 2400
- },
- "draft-board-gene-to-protein": {
-  "height": 2000,
-  "html": "round01/draft/src/board-gene-to-protein.html",
-  "round": "round01",
-  "width": 3000
- },
- "draft-chalk-doodle-tile": {
-  "height": 2000,
-  "html": "round01/draft/src/chalk-doodle-tile.html",
-  "round": "round01",
-  "width": 2000
- },
- "draft-flagellar-motor-banner": {
-  "height": 1000,
-  "html": "round01/draft/src/flagellar-motor-banner.html",
-  "round": "round01",
-  "width": 3000
- },
- "draft-injectisome-bookmark": {
-  "height": 2400,
-  "html": "round01/draft/src/injectisome-bookmark.html",
-  "round": "round01",
-  "width": 600
- },
- "draft-lecture-one-cover": {
-  "height": 1080,
-  "html": "round01/draft/src/lecture-one-cover.html",
-  "round": "round01",
-  "width": 1920
- },
- "draft-ms-ring-half-section": {
-  "height": 2400,
-  "html": "round01/draft/src/ms-ring-half-section.html",
-  "round": "round01",
-  "width": 2400
- },
- "draft-proteasome-wallpaper": {
-  "height": 2796,
-  "html": "round01/draft/src/proteasome-wallpaper.html",
-  "round": "round01",
-  "width": 1290
- },
- "draft-todays-molecule-trna": {
-  "height": 2000,
-  "html": "round01/draft/src/todays-molecule-trna.html",
-  "round": "round01",
-  "width": 2000
- },
- "draft-trap-ring-coaster": {
-  "height": 2000,
-  "html": "round01/draft/src/trap-ring-coaster.html",
-  "round": "round01",
-  "width": 2000
- },
- "enzyme-cellulase-bookmark": {
-  "height": 2400,
-  "html": "round02/enzyme/src/cellulase-bookmark.html",
-  "round": "round02",
-  "width": 600
- },
- "enzyme-chymotrypsin-plate": {
-  "height": 1200,
-  "html": "round02/enzyme/src/chymotrypsin-plate.html",
-  "round": "round02",
-  "width": 1800
- },
- "enzyme-enzyme-sticker-sheet": {
-  "height": 2000,
-  "html": "round02/enzyme/src/enzyme-sticker-sheet.html",
-  "round": "round02",
-  "width": 2000
- },
- "enzyme-femoco-jewel-box": {
-  "height": 3200,
-  "html": "round02/enzyme/src/femoco-jewel-box.html",
-  "round": "round02",
-  "width": 2400
- },
- "enzyme-glutamine-synthetase-medallion": {
-  "height": 2000,
-  "html": "round02/enzyme/src/glutamine-synthetase-medallion.html",
-  "round": "round02",
-  "width": 2000
- },
- "enzyme-p450-blueprint-sheet": {
-  "height": 2000,
-  "html": "round02/enzyme/src/p450-blueprint-sheet.html",
-  "round": "round02",
-  "width": 3000
- },
- "enzyme-pdh-cores-square": {
-  "height": 2000,
-  "html": "round02/enzyme/src/pdh-cores-square.html",
-  "round": "round02",
-  "width": 2000
- },
- "enzyme-phycocyanin-ring": {
-  "height": 2400,
-  "html": "round02/enzyme/src/phycocyanin-ring.html",
-  "round": "round02",
-  "width": 2400
- },
- "enzyme-rubisco-slide-cover": {
-  "height": 1080,
-  "html": "round02/enzyme/src/rubisco-slide-cover.html",
-  "round": "round02",
-  "width": 1920
- },
- "everyday-a-metro": {
+ "balloons": {
   "height": 1800,
-  "html": "round06/a/src/metro.html",
-  "round": "round06",
-  "width": 3600
+  "original": "balloons.png",
+  "release": "remade-2026",
+  "source": "r/src/balloons.html",
+  "width": 3200
  },
- "everyday-a-springs": {
-  "height": 2000,
-  "html": "round06/a/src/springs.html",
-  "round": "round06",
+ "bar": {
+  "height": 2400,
+  "original": "bar.png",
+  "release": "remade-2026",
+  "source": "f/src/bar/",
   "width": 3000
  },
- "everyday-a-storm": {
-  "height": 2000,
-  "html": "round06/a/src/storm.html",
-  "round": "round06",
-  "width": 3000
+ "belladonna": {
+  "height": 2200,
+  "original": "belladonna.png",
+  "release": "remade-2026",
+  "source": "e/src/belladonna/",
+  "width": 3200
  },
- "everyday-b-snow-crystals": {
+ "beta-sandwich": {
+  "height": 2400,
+  "original": "beta-sandwich.png",
+  "release": "remade-2026",
+  "source": "b/src/beta-sandwich/",
+  "width": 3200
+ },
+ "bloom": {
   "height": 3200,
-  "html": "round06/b/src/snow-crystals.html",
-  "round": "round06",
+  "original": "bloom.png",
+  "release": "remade-2026",
+  "source": "k/src/bloom.html",
   "width": 2400
  },
- "everyday-c-abc": {
-  "height": 3600,
-  "html": "round06/c/src/abc.html",
-  "round": "round06",
+ "bouquet": {
+  "height": 3000,
+  "original": "bouquet.png",
+  "release": "remade-2026",
+  "source": "p/src/bouquet/",
+  "width": 2400
+ },
+ "bulb": {
+  "height": 2000,
+  "original": "bulb.png",
+  "release": "remade-2026",
+  "source": "d/src/bulb/",
+  "width": 3000
+ },
+ "butterflies": {
+  "height": 2400,
+  "original": "butterflies.png",
+  "release": "remade-2026",
+  "source": "r/src/butterflies.html",
+  "width": 3200
+ },
+ "candle": {
+  "height": 1700,
+  "original": "candle.png",
+  "release": "remade-2026",
+  "source": "d/src/candle/",
+  "width": 3200
+ },
+ "chorus-line": {
+  "height": 1800,
+  "original": "chorus-line.png",
+  "release": "remade-2026",
+  "source": "j/src/chorus-line.html",
+  "width": 3200
+ },
+ "city": {
+  "height": 2000,
+  "original": "city.png",
+  "release": "remade-2026",
+  "source": "n/src/city.html",
+  "width": 3200
+ },
+ "claw": {
+  "height": 3200,
+  "original": "claw.png",
+  "release": "remade-2026",
+  "source": "q/src/claw.html",
+  "width": 2200
+ },
+ "clover": {
+  "height": 3000,
+  "original": "clover.png",
+  "release": "remade-2026",
+  "source": "s/src/clover/",
+  "width": 2400
+ },
+ "corona": {
+  "height": 3000,
+  "original": "corona.png",
+  "release": "remade-2026",
+  "source": "j/src/corona.html",
+  "width": 2400
+ },
+ "counting-quilt": {
+  "height": 3160,
+  "original": "counting-quilt.png",
+  "release": "remade-2026",
+  "source": "r/src/quilt.html",
+  "width": 2800
+ },
+ "dishevelled": {
+  "height": 3000,
+  "original": "dishevelled.png",
+  "release": "remade-2026",
+  "source": "g/src/dishevelled.html",
+  "width": 2400
+ },
+ "doubling": {
+  "height": 3394,
+  "original": "doubling.png",
+  "release": "remade-2026",
+  "source": "g/src/doubling.html",
+  "width": 2400
+ },
+ "downstream": {
+  "height": 3200,
+  "original": "downstream.png",
+  "release": "remade-2026",
+  "source": "a/src/downstream.html",
   "width": 2400
  },
  "everyday-c-hazard": {
@@ -328,59 +173,68 @@
   "round": "round06",
   "width": 2400
  },
- "everyday-c-pegboard": {
+ "eye-chart": {
+  "height": 3000,
+  "original": "eye-chart.png",
+  "release": "remade-2026",
+  "source": "d/src/c/",
+  "width": 2100
+ },
+ "eyes": {
+  "height": 3200,
+  "original": "eyes.png",
+  "release": "remade-2026",
+  "source": "j/src/eyes.html",
+  "width": 2400
+ },
+ "family": {
+  "height": 3200,
+  "original": "family.png",
+  "release": "remade-2026",
+  "source": "h/src/family.html",
+  "width": 2400
+ },
+ "fever": {
+  "height": 3000,
+  "original": "fever.png",
+  "release": "remade-2026",
+  "source": "d/src/fever/",
+  "width": 3000
+ },
+ "fingerprint": {
+  "height": 3000,
+  "original": "fingerprint.png",
+  "release": "remade-2026",
+  "source": "o/src/fingerprint/",
+  "width": 2400
+ },
+ "fireflies": {
+  "height": 3200,
+  "original": "fireflies.png",
+  "release": "remade-2026",
+  "source": "b/src/fireflies/",
+  "width": 2400
+ },
+ "five-a-day": {
+  "height": 3000,
+  "original": "five-a-day.png",
+  "release": "remade-2026",
+  "source": "q/src/five-a-day.html",
+  "width": 2400
+ },
+ "flat-pack-virus": {
   "height": 2000,
-  "html": "round06/c/src/pegboard.html",
-  "round": "round06",
+  "original": "flat-pack-virus.png",
+  "release": "remade-2026",
+  "source": "a/src/flat-pack-virus.html",
   "width": 3000
  },
- "everyday-d-clouds": {
-  "height": 3200,
-  "html": "round06/d/src/clouds.html",
-  "round": "round06",
-  "width": 2400
- },
- "everyday-d-pattern": {
-  "height": 2000,
-  "html": "round06/d/src/pattern.html",
-  "round": "round06",
-  "width": 3000
- },
- "everyday-e-bombykol": {
-  "height": 3200,
-  "html": "round06/e/src/bombykol.html",
-  "round": "round06",
-  "width": 2400
- },
- "everyday-e-locomotion": {
-  "height": 2000,
-  "html": "round06/e/src/locomotion.html",
-  "round": "round06",
-  "width": 3000
- },
- "everyday-e-prestin-song": {
-  "height": 3200,
-  "html": "round06/e/src/prestin-song.html",
-  "round": "round06",
-  "width": 2400
- },
- "everyday-f-banknote": {
-  "height": 1500,
-  "html": "round06/f/src/banknote.html",
-  "round": "round06",
-  "width": 3000
- },
- "everyday-f-barrel": {
-  "height": 1400,
-  "html": "round06/f/src/barrel.html",
-  "round": "round06",
-  "width": 3600
- },
- "everyday-f-filament": {
-  "height": 3200,
-  "html": "round06/f/src/filament.html",
-  "round": "round06",
-  "width": 2400
+ "from-inside": {
+  "height": 3300,
+  "original": "from-inside.png",
+  "release": "remade-2026",
+  "source": "j/src/from-inside.html",
+  "width": 2200
  },
  "from-scratch": {
   "film": true,
@@ -391,203 +245,61 @@
   "source": "scratch.js",
   "width": 1920
  },
- "glass-a-abyss": {
-  "height": 1080,
-  "html": "round04/a/src/abyss.html",
-  "round": "round04",
-  "width": 1920
- },
- "glass-a-micrograph": {
-  "height": 2000,
-  "html": "round04/a/src/micrograph.html",
-  "round": "round04",
-  "width": 2000
- },
- "glass-a-planisphere": {
-  "height": 2000,
-  "html": "round04/a/src/planisphere.html",
-  "round": "round04",
-  "width": 2000
- },
- "glass-a-three-inks": {
-  "height": 3200,
-  "html": "round04/a/src/three-inks.html",
-  "round": "round04",
+ "gamma": {
+  "height": 3000,
+  "original": "gamma.png",
+  "release": "remade-2026",
+  "source": "k/src/gamma.html",
   "width": 2400
  },
- "glass-b-delft": {
-  "height": 2400,
-  "html": "round04/b/src/delft.html",
-  "round": "round04",
+ "gears": {
+  "height": 3000,
+  "original": "gears.png",
+  "release": "remade-2026",
+  "source": "m/src/gears/",
   "width": 2400
  },
- "glass-b-hanabi": {
-  "height": 3200,
-  "html": "round04/b/src/hanabi.html",
-  "round": "round04",
+ "genes": {
+  "height": 3000,
+  "original": "genes.png",
+  "release": "remade-2026",
+  "source": "b/src/genes/",
   "width": 2400
  },
- "glass-b-wallpaper": {
-  "height": 2000,
-  "html": "round04/b/src/wallpaper.html",
-  "round": "round04",
-  "width": 2000
- },
- "glass-c-kintsugi": {
-  "height": 2400,
-  "html": "round04/c/src/kintsugi.html",
-  "round": "round04",
+ "go-on-pull": {
+  "height": 3000,
+  "original": "go-on-pull.png",
+  "release": "remade-2026",
+  "source": "o/src/go-on-pull/",
   "width": 2400
  },
- "glass-c-lanterns": {
-  "height": 2796,
-  "html": "round04/c/src/lanterns.html",
-  "round": "round04",
-  "width": 1290
- },
- "glass-c-mobile": {
-  "height": 3200,
-  "html": "round04/c/src/mobile.html",
-  "round": "round04",
-  "width": 2400
- },
- "glass-c-wayang": {
-  "height": 2000,
-  "html": "round04/c/src/wayang.html",
-  "round": "round04",
-  "width": 3000
- },
- "glass-d-crate-label": {
-  "height": 2200,
-  "html": "round04/d/src/crate-label.html",
-  "round": "round04",
+ "goliath": {
+  "height": 3500,
+  "original": "goliath.png",
+  "release": "remade-2026",
+  "source": "h/src/goliath.html",
   "width": 2800
  },
- "glass-d-cyanotype": {
-  "height": 3200,
-  "html": "round04/d/src/cyanotype.html",
-  "round": "round04",
+ "hair-of-the-dog": {
+  "height": 3000,
+  "original": "hair-of-the-dog.png",
+  "release": "remade-2026",
+  "source": "e/src/hair-of-the-dog/",
   "width": 2400
  },
- "glass-d-night-side": {
+ "hammerhead": {
+  "height": 2000,
+  "original": "hammerhead.jpg",
+  "release": "remade-2026",
+  "source": "i/src/hammerhead/",
+  "width": 3000
+ },
+ "heavy-metal": {
   "height": 2400,
-  "html": "round04/d/src/night-side.html",
-  "round": "round04",
+  "original": "heavy-metal.png",
+  "release": "remade-2026",
+  "source": "q/src/heavy-metal.html",
   "width": 2400
- },
- "glass-d-stamps": {
-  "height": 2800,
-  "html": "round04/d/src/stamps.html",
-  "round": "round04",
-  "width": 2600
- },
- "glass-e-honesty": {
-  "height": 3200,
-  "html": "round04/e/src/honesty.html",
-  "round": "round04",
-  "width": 2400
- },
- "glass-e-illuminated": {
-  "height": 3200,
-  "html": "round04/e/src/illuminated.html",
-  "round": "round04",
-  "width": 2400
- },
- "glass-e-island": {
-  "height": 2000,
-  "html": "round04/e/src/island.html",
-  "round": "round04",
-  "width": 3000
- },
- "glass-e-procession": {
-  "height": 1000,
-  "html": "round04/e/src/procession.html",
-  "round": "round04",
-  "width": 3000
- },
- "glass-f-ink-branch": {
-  "height": 3200,
-  "html": "round04/f/src/ink-branch.html",
-  "round": "round04",
-  "width": 1200
- },
- "glass-f-iron-thread": {
-  "height": 2000,
-  "html": "round04/f/src/iron-thread.html",
-  "round": "round04",
-  "width": 2000
- },
- "glass-f-two-fold-king": {
-  "height": 2800,
-  "html": "round04/f/src/two-fold-king.html",
-  "round": "round04",
-  "width": 2000
- },
- "glue-auxin-blueprint-sheet": {
-  "height": 2000,
-  "html": "round02/glue/src/auxin-blueprint-sheet.html",
-  "round": "round02",
-  "width": 3000
- },
- "glue-calcineurin-two-glues-postcard": {
-  "height": 1200,
-  "html": "round02/glue/src/calcineurin-two-glues-postcard.html",
-  "round": "round02",
-  "width": 1800
- },
- "glue-eight-glues-banner": {
-  "height": 1000,
-  "html": "round02/glue/src/eight-glues-banner.html",
-  "round": "round02",
-  "width": 3000
- },
- "glue-fusicoccin-sketch": {
-  "height": 2000,
-  "html": "round02/glue/src/fusicoccin-sketch.html",
-  "round": "round02",
-  "width": 3000
- },
- "glue-gibberellin-bookmark": {
-  "height": 2400,
-  "html": "round02/glue/src/gibberellin-bookmark.html",
-  "round": "round02",
-  "width": 600
- },
- "glue-glue-neon-set": {
-  "height": 2000,
-  "html": "round02/glue/src/glue-neon-set.html",
-  "round": "round02",
-  "width": 2000
- },
- "glue-glue-rapamycin-poster": {
-  "height": 3200,
-  "html": "round02/glue/src/glue-rapamycin-poster.html",
-  "round": "round02",
-  "width": 2400
- },
- "glue-indisulam-comic-poster": {
-  "height": 3200,
-  "html": "round02/glue/src/indisulam-comic-poster.html",
-  "round": "round02",
-  "width": 2400
- },
- "glue-lenalidomide-wallpaper": {
-  "height": 2796,
-  "html": "round02/glue/src/lenalidomide-wallpaper.html",
-  "round": "round02",
-  "width": 1290
- },
- "glue-stuck-on-you-badge": {
-  "height": 2000,
-  "html": "round02/glue/src/stuck-on-you-badge.html",
-  "round": "round02",
-  "width": 2000
- },
- "glue-three-steps-slide": {
-  "height": 1080,
-  "html": "round02/glue/src/three-steps-slide.html",
-  "round": "round02",
-  "width": 1920
  },
  "history-film": {
   "film": true,
@@ -598,55 +310,43 @@
   "source": "scenes/",
   "width": 1920
  },
- "ink-a-billboard": {
-  "height": 2000,
-  "html": "round08/a/src/billboard.html",
-  "round": "round08",
-  "width": 3000
- },
- "ink-a-manga": {
-  "height": 3400,
-  "html": "round08/a/src/manga.html",
-  "round": "round08",
+ "holliday-junction": {
+  "height": 3200,
+  "original": "holliday-junction.png",
+  "release": "remade-2026",
+  "source": "n/src/holliday-junction.html",
   "width": 2400
  },
- "ink-a-serotonin-x12": {
-  "height": 2400,
-  "html": "round08/a/src/serotonin-x12.html",
-  "round": "round08",
+ "hop": {
+  "height": 3200,
+  "original": "hop.jpg",
+  "release": "remade-2026",
+  "source": "f/src/hop/",
+  "width": 2400
+ },
+ "hot-and-cold": {
+  "height": 2000,
+  "original": "hot-and-cold.png",
+  "release": "remade-2026",
+  "source": "a/src/hot-and-cold.html",
   "width": 3000
  },
- "ink-b-dew-globe": {
-  "height": 1500,
-  "html": "round08/b/src/dew-globe.html",
-  "round": "round08",
-  "width": 3600
+ "i-must-not-misfold": {
+  "height": 1800,
+  "original": "i-must-not-misfold.jpg",
+  "release": "remade-2026",
+  "source": "f/src/i-must-not-misfold/",
+  "width": 3200
  },
- "ink-b-drying-out": {
-  "height": 2250,
-  "html": "round08/b/src/drying-out.html",
-  "round": "round08",
-  "width": 3600
- },
- "ink-b-single-file": {
-  "height": 2796,
-  "html": "round08/b/src/single-file.html",
-  "round": "round08",
-  "width": 1290
- },
- "ink-bookmark": {
-  "height": 2400,
-  "html": "round01/ink/src/bookmark.html",
-  "round": "round01",
-  "width": 600
+ "importin-to-me": {
+  "height": 3000,
+  "original": "importin-to-me.png",
+  "release": "remade-2026",
+  "source": "p/src/importin-to-me/",
+  "width": 2400
  },
  "ink-c-sea-glass": {
   "height": 2400,
-  "round": "round08",
-  "width": 2400
- },
- "ink-c-tumbled": {
-  "height": 4200,
   "round": "round08",
   "width": 2400
  },
@@ -655,277 +355,100 @@
   "round": "round08",
   "width": 3000
  },
- "ink-capsid": {
+ "inkblot": {
+  "height": 2600,
+  "original": "inkblot.png",
+  "release": "remade-2026",
+  "source": "g/src/inkblot.make.sh",
+  "width": 3200
+ },
+ "insula": {
+  "height": 3000,
+  "original": "insula.png",
+  "release": "remade-2026",
+  "source": "o/src/insula/",
+  "width": 2400
+ },
+ "jackpot": {
   "height": 2400,
-  "html": "round01/ink/src/capsid.html",
-  "round": "round01",
-  "width": 2400
- },
- "ink-d-backbar": {
-  "height": 3200,
-  "html": "round08/d/src/backbar.html",
-  "round": "round08",
-  "width": 2400
- },
- "ink-d-lineup": {
-  "height": 2160,
-  "html": "round08/d/src/lineup.html",
-  "round": "round08",
+  "original": "jackpot.png",
+  "release": "remade-2026",
+  "source": "a/src/jackpot.html",
   "width": 3000
  },
- "ink-d-stones": {
-  "height": 1900,
-  "html": "round08/d/src/stones.html",
-  "round": "round08",
-  "width": 3200
- },
- "ink-e-label": {
-  "height": 3200,
-  "html": "round08/e/src/label.html",
-  "round": "round08",
-  "width": 2400
- },
- "ink-e-packet": {
-  "height": 2700,
-  "html": "round08/e/src/packet.html",
-  "round": "round08",
-  "width": 1800
- },
- "ink-e-plate": {
-  "height": 4000,
-  "html": "round08/e/src/plate.html",
-  "round": "round08",
-  "width": 3000
- },
- "ink-ex-libris": {
-  "height": 2000,
-  "html": "round01/ink/src/ex-libris.html",
-  "round": "round01",
+ "jellyfish": {
+  "height": 3000,
+  "original": "jellyfish.png",
+  "release": "remade-2026",
+  "source": "c/src/jellyfish/",
   "width": 2000
  },
- "ink-f-eight-bars": {
-  "height": 2640,
-  "round": "round08",
-  "width": 3600
+ "jumper": {
+  "height": 2600,
+  "original": "jumper.png",
+  "release": "remade-2026",
+  "source": "p/src/jumper/",
+  "width": 2800
  },
- "ink-f-temperature-factor": {
+ "laughing-gas": {
   "height": 3200,
-  "round": "round08",
+  "original": "laughing-gas.png",
+  "release": "remade-2026",
+  "source": "e/src/laughing-gas/",
+  "width": 2200
+ },
+ "leaks-by-design": {
+  "height": 3200,
+  "original": "leaks-by-design.png",
+  "release": "remade-2026",
+  "source": "b/src/leaks-by-design/",
+  "width": 2300
+ },
+ "life-class": {
+  "height": 1712,
+  "original": "life-class.png",
+  "release": "remade-2026",
+  "source": "r/src/life-class.html",
+  "width": 3040
+ },
+ "lift": {
+  "height": 3000,
+  "original": "lift.png",
+  "release": "remade-2026",
+  "source": "k/src/lift.html",
   "width": 2400
  },
- "ink-f-thioredoxin-sett": {
-  "height": 3200,
-  "round": "round08",
-  "width": 2400
- },
- "ink-field-notebook": {
-  "height": 2000,
-  "html": "round01/ink/src/field-notebook.html",
-  "round": "round01",
-  "width": 3000
- },
- "ink-nucleosome": {
-  "height": 2000,
-  "html": "round01/ink/src/nucleosome.html",
-  "round": "round01",
-  "width": 3000
- },
- "ink-postcard": {
-  "height": 1200,
-  "html": "round01/ink/src/postcard.html",
-  "round": "round01",
-  "width": 1800
- },
- "ink-ribozyme": {
-  "height": 3200,
-  "html": "round01/ink/src/ribozyme.html",
-  "round": "round01",
-  "width": 2400
- },
- "ink-riso": {
-  "height": 2000,
-  "html": "round01/ink/src/riso.html",
-  "round": "round01",
+ "lighthouse": {
+  "height": 3000,
+  "original": "lighthouse.png",
+  "release": "remade-2026",
+  "source": "d/src/lighthouse/",
   "width": 2000
  },
- "ink-slide-cover": {
-  "height": 1080,
-  "html": "round01/ink/src/slide-cover.html",
-  "round": "round01",
-  "width": 1920
+ "loch-ness": {
+  "height": 2000,
+  "original": "loch-ness.png",
+  "release": "remade-2026",
+  "source": "c/src/loch-ness/",
+  "width": 3000
  },
- "mark-a-flyer": {
-  "height": 3200,
-  "html": "round11/a/src/flyer.html",
-  "round": "round11",
-  "width": 2400
- },
- "mark-a-front-page": {
-  "height": 3400,
-  "html": "round11/a/src/front-page.html",
-  "round": "round11",
-  "width": 2400
- },
- "mark-b-blackboard": {
-  "height": 1800,
-  "html": "round11/b/src/blackboard.html",
-  "round": "round11",
-  "width": 3200
- },
- "mark-b-pore-houses": {
+ "lollies": {
   "height": 2400,
-  "html": "round11/b/src/pore-houses.html",
-  "round": "round11",
-  "width": 3600
- },
- "mark-c-glassware": {
-  "height": 3200,
-  "round": "round11",
-  "width": 2400
- },
- "mark-c-segmented-turnings": {
-  "height": 2250,
-  "round": "round11",
-  "width": 4000
- },
- "mark-d-heat-camera": {
-  "height": 1800,
-  "round": "round11",
-  "width": 2400
- },
- "mark-d-paint-by-numbers": {
-  "height": 3200,
-  "round": "round11",
-  "width": 2400
- },
- "mark-d-pharmacophore-card": {
-  "height": 2520,
-  "round": "round11",
-  "width": 1800
- },
- "mark-e-four-ways": {
-  "height": 3250,
-  "html": "round11/e/src/four-ways.html",
-  "round": "round11",
-  "width": 2600
- },
- "mark-e-seam": {
-  "height": 3200,
-  "html": "round11/e/src/seam.html",
-  "round": "round11",
-  "width": 2400
- },
- "mark-e-stereoview": {
-  "height": 2120,
-  "html": "round11/e/src/stereoview.html",
-  "round": "round11",
-  "width": 3200
- },
- "mark-f-exploded": {
-  "height": 3200,
-  "html": "round11/f/src/exploded.html",
-  "round": "round11",
-  "width": 2400
- },
- "mark-f-filament": {
-  "height": 1800,
-  "html": "round11/f/src/filament.html",
-  "round": "round11",
+  "original": "lollies.png",
+  "release": "remade-2026",
+  "source": "p/src/lollies/",
   "width": 3000
  },
- "mark-f-seating": {
-  "height": 3200,
-  "html": "round11/f/src/seating.html",
-  "round": "round11",
-  "width": 2400
- },
- "medicine-badge-doxorubicin": {
-  "height": 2000,
-  "html": "round02/medicine/src/badge-doxorubicin.html",
-  "round": "round02",
-  "width": 2000
+ "lullaby": {
+  "height": 1600,
+  "original": "lullaby.png",
+  "release": "remade-2026",
+  "source": "p/src/lullaby/",
+  "width": 3200
  },
  "medicine-blister-pack": {
   "height": 2000,
   "html": "round02/medicine/src/blister-pack.html",
-  "round": "round02",
-  "width": 2000
- },
- "medicine-blueprint-vancomycin": {
-  "height": 3200,
-  "html": "round02/medicine/src/blueprint-vancomycin.html",
-  "round": "round02",
-  "width": 2400
- },
- "medicine-botanical-plate": {
-  "height": 3200,
-  "html": "round02/medicine/src/botanical-plate.html",
-  "round": "round02",
-  "width": 2400
- },
- "medicine-chalk-anaesthetics": {
-  "height": 2000,
-  "html": "round02/medicine/src/chalk-anaesthetics.html",
-  "round": "round02",
-  "width": 3000
- },
- "medicine-neon-pharmacy": {
-  "height": 1080,
-  "html": "round02/medicine/src/neon-pharmacy.html",
-  "round": "round02",
-  "width": 1920
- },
- "medicine-pattern-antibiotics": {
-  "height": 2000,
-  "html": "round02/medicine/src/pattern-antibiotics.html",
-  "round": "round02",
-  "width": 2000
- },
- "medicine-size-lineup": {
-  "height": 1000,
-  "html": "round02/medicine/src/size-lineup.html",
-  "round": "round02",
-  "width": 3000
- },
- "medicine-wallpaper-antivirals": {
-  "height": 2796,
-  "html": "round02/medicine/src/wallpaper-antivirals.html",
-  "round": "round02",
-  "width": 1290
- },
- "membrane-barrel-plate": {
-  "height": 1200,
-  "html": "round02/membrane/src/barrel-plate.html",
-  "round": "round02",
-  "width": 1800
- },
- "membrane-chalkboard-receptor": {
-  "height": 2400,
-  "html": "round02/membrane/src/chalkboard-receptor.html",
-  "round": "round02",
-  "width": 2400
- },
- "membrane-complex-one-blueprint": {
-  "height": 2000,
-  "html": "round02/membrane/src/complex-one-blueprint.html",
-  "round": "round02",
-  "width": 3000
- },
- "membrane-five-around-a-pore": {
-  "height": 2000,
-  "html": "round02/membrane/src/five-around-a-pore.html",
-  "round": "round02",
-  "width": 2000
- },
- "membrane-gap-junction-bookmark": {
-  "height": 2400,
-  "html": "round02/membrane/src/gap-junction-bookmark.html",
-  "round": "round02",
-  "width": 600
- },
- "membrane-piezo-medallion": {
-  "height": 2000,
-  "html": "round02/membrane/src/piezo-medallion.html",
   "round": "round02",
   "width": 2000
  },
@@ -935,119 +458,12 @@
   "round": "round02",
   "width": 2000
  },
- "membrane-slide-pump": {
-  "height": 1080,
-  "html": "round02/membrane/src/slide-pump.html",
-  "round": "round02",
-  "width": 1920
- },
- "membrane-transporter-stickers": {
-  "height": 1000,
-  "html": "round02/membrane/src/transporter-stickers.html",
-  "round": "round02",
-  "width": 3000
- },
- "membrane-two-membranes": {
-  "height": 3200,
-  "html": "round02/membrane/src/two-membranes.html",
-  "round": "round02",
-  "width": 2400
- },
- "mix-bookmark-sketch-to-finish": {
-  "height": 2400,
-  "html": "round01/mix/src/bookmark-sketch-to-finish.html",
-  "round": "round01",
-  "width": 600
- },
- "mix-cage-day-and-night": {
-  "height": 2000,
-  "html": "round01/mix/src/cage-day-and-night.html",
-  "round": "round01",
-  "width": 2000
- },
- "mix-four-seasons-spike": {
-  "height": 2000,
-  "html": "round01/mix/src/four-seasons-spike.html",
-  "round": "round01",
-  "width": 3000
- },
- "mix-pcna-target": {
-  "height": 2400,
-  "html": "round01/mix/src/pcna-target.html",
-  "round": "round01",
-  "width": 2400
- },
- "mix-poster-one-barrel-twelve-looks": {
-  "height": 3200,
-  "html": "round01/mix/src/poster-one-barrel-twelve-looks.html",
-  "round": "round01",
-  "width": 2400
- },
- "mix-slide-cover-kinase": {
-  "height": 1080,
-  "html": "round01/mix/src/slide-cover-kinase.html",
-  "round": "round01",
-  "width": 1920
- },
- "mix-stamps-caffeine-twelve-looks": {
-  "height": 2000,
-  "html": "round01/mix/src/stamps-caffeine-twelve-looks.html",
-  "round": "round01",
-  "width": 2000
- },
- "mix-wallpaper-rotor-stack": {
-  "height": 2796,
-  "html": "round01/mix/src/wallpaper-rotor-stack.html",
-  "round": "round01",
-  "width": 1290
- },
- "nature-buckyball-badge": {
-  "height": 2000,
-  "html": "round02/nature/src/buckyball-badge.html",
-  "round": "round02",
-  "width": 2000
- },
- "nature-limonene-citrus-pattern": {
-  "height": 2000,
-  "html": "round02/nature/src/limonene-citrus-pattern.html",
-  "round": "round02",
-  "width": 2000
- },
- "nature-lycopene-bookmark": {
-  "height": 2400,
-  "html": "round02/nature/src/lycopene-bookmark.html",
-  "round": "round02",
-  "width": 600
- },
- "nature-mood-stickers": {
-  "height": 2000,
-  "html": "round02/nature/src/mood-stickers.html",
-  "round": "round02",
-  "width": 2000
- },
- "nature-pigment-paintbox": {
-  "height": 3200,
-  "html": "round02/nature/src/pigment-paintbox.html",
-  "round": "round02",
-  "width": 2400
- },
- "nature-pixel-inventory": {
-  "height": 1200,
-  "html": "round02/nature/src/pixel-inventory.html",
-  "round": "round02",
-  "width": 1800
- },
- "nature-poison-cabinet": {
-  "height": 2796,
-  "html": "round02/nature/src/poison-cabinet.html",
-  "round": "round02",
-  "width": 1290
- },
- "nature-spice-rack": {
-  "height": 2000,
-  "html": "round02/nature/src/spice-rack.html",
-  "round": "round02",
-  "width": 3000
+ "mind-the-gap": {
+  "height": 2160,
+  "original": "mind-the-gap.png",
+  "release": "remade-2026",
+  "source": "o/src/mind-the-gap/",
+  "width": 3060
  },
  "nature-theobromine-chocolate-box": {
   "height": 2000,
@@ -1055,141 +471,51 @@
   "round": "round02",
   "width": 2000
  },
- "neon-badge-atp": {
-  "height": 2000,
-  "html": "round01/neon/src/badge-atp.html",
-  "round": "round01",
-  "width": 2000
- },
- "neon-bookmark-collagen": {
-  "height": 2400,
-  "html": "round01/neon/src/bookmark-collagen.html",
-  "round": "round01",
-  "width": 600
- },
- "neon-coaster-kcsa": {
-  "height": 2000,
-  "html": "round01/neon/src/coaster-kcsa.html",
-  "round": "round01",
-  "width": 2000
- },
- "neon-illustration-hemolysin": {
-  "height": 2400,
-  "html": "round01/neon/src/illustration-hemolysin.html",
-  "round": "round01",
-  "width": 2400
- },
- "neon-illustration-nucleosome": {
-  "height": 2000,
-  "html": "round01/neon/src/illustration-nucleosome.html",
-  "round": "round01",
+ "nested": {
+  "height": 3240,
+  "original": "nested.png",
+  "release": "remade-2026",
+  "source": "k/src/nested.html",
   "width": 3000
  },
- "neon-poster-hiv-capsid": {
-  "height": 3200,
-  "html": "round01/neon/src/poster-hiv-capsid.html",
-  "round": "round01",
+ "next-step": {
+  "height": 1920,
+  "original": "next-step.png",
+  "release": "remade-2026",
+  "source": "q/src/next-step.make.sh",
+  "width": 3072
+ },
+ "night-freight": {
+  "height": 2000,
+  "original": "night-freight.png",
+  "release": "remade-2026",
+  "source": "m/src/night-freight/",
+  "width": 3200
+ },
+ "night-market": {
+  "height": 2400,
+  "original": "night-market.png",
+  "release": "remade-2026",
+  "source": "n/src/night-market.html",
+  "width": 3200
+ },
+ "no-left-turn": {
+  "height": 3000,
+  "original": "no-left-turn.png",
+  "release": "remade-2026",
+  "source": "f/src/no-left-turn/",
   "width": 2400
  },
- "neon-sign-open-late": {
-  "height": 2000,
-  "html": "round01/neon/src/sign-open-late.html",
-  "round": "round01",
-  "width": 2000
- },
- "neon-slide-trna": {
-  "height": 1080,
-  "html": "round01/neon/src/slide-trna.html",
-  "round": "round01",
-  "width": 1920
- },
- "neon-square-ferritin": {
-  "height": 2000,
-  "html": "round01/neon/src/square-ferritin.html",
-  "round": "round01",
-  "width": 2000
- },
- "neon-wallpaper-atp-synthase": {
-  "height": 2796,
-  "html": "round01/neon/src/wallpaper-atp-synthase.html",
-  "round": "round01",
-  "width": 1290
- },
- "nucleic-array-banner": {
-  "height": 1000,
-  "html": "round02/nucleic/src/array-banner.html",
-  "round": "round02",
-  "width": 3000
- },
- "nucleic-clamp-seal": {
-  "height": 2000,
-  "html": "round02/nucleic/src/clamp-seal.html",
-  "round": "round02",
-  "width": 2000
- },
- "nucleic-gquad-wallpaper": {
-  "height": 2796,
-  "html": "round02/nucleic/src/gquad-wallpaper.html",
-  "round": "round02",
-  "width": 1290
- },
- "nucleic-hammerhead-plate": {
-  "height": 1200,
-  "html": "round02/nucleic/src/hammerhead-plate.html",
-  "round": "round02",
-  "width": 1800
- },
- "nucleic-lac-slide": {
-  "height": 1080,
-  "html": "round02/nucleic/src/lac-slide.html",
-  "round": "round02",
-  "width": 1920
+ "no-returns": {
+  "height": 3000,
+  "original": "no-returns.png",
+  "release": "remade-2026",
+  "source": "m/src/no-returns/",
+  "width": 2200
  },
  "nucleic-loader-square": {
   "height": 2000,
   "html": "round02/nucleic/src/loader-square.html",
-  "round": "round02",
-  "width": 2000
- },
- "nucleic-polii-poster": {
-  "height": 3200,
-  "html": "round02/nucleic/src/polii-poster.html",
-  "round": "round02",
-  "width": 2400
- },
- "nucleic-sticker-sheet": {
-  "height": 2000,
-  "html": "round02/nucleic/src/sticker-sheet.html",
-  "round": "round02",
-  "width": 2000
- },
- "nucleic-tale-bookmark": {
-  "height": 2400,
-  "html": "round02/nucleic/src/tale-bookmark.html",
-  "round": "round02",
-  "width": 600
- },
- "nucleic-triangle-blueprint": {
-  "height": 1200,
-  "html": "round02/nucleic/src/triangle-blueprint.html",
-  "round": "round02",
-  "width": 1800
- },
- "odd-cage-square": {
-  "height": 2000,
-  "html": "round02/odd/src/cage-square.html",
-  "round": "round02",
-  "width": 2000
- },
- "odd-clathrin-basket": {
-  "height": 2000,
-  "html": "round02/odd/src/clathrin-basket.html",
-  "round": "round02",
-  "width": 3000
- },
- "odd-designed-bestiary": {
-  "height": 2000,
-  "html": "round02/odd/src/designed-bestiary.html",
   "round": "round02",
   "width": 2000
  },
@@ -1202,47 +528,19 @@
   "source": "odd.js",
   "width": 1920
  },
- "odd-fd-banner": {
-  "height": 1000,
-  "html": "round02/odd/src/fd-banner.html",
-  "round": "round02",
-  "width": 3000
- },
- "odd-pilus-bookmark": {
-  "height": 2400,
-  "html": "round02/odd/src/pilus-bookmark.html",
-  "round": "round02",
-  "width": 600
- },
- "odd-portal-slide": {
-  "height": 1080,
-  "html": "round02/odd/src/portal-slide.html",
-  "round": "round02",
-  "width": 1920
- },
- "odd-shell-stickers": {
-  "height": 1200,
-  "html": "round02/odd/src/shell-stickers.html",
-  "round": "round02",
-  "width": 1800
- },
- "odd-tmv-medallion": {
-  "height": 2000,
-  "html": "round02/odd/src/tmv-medallion.html",
-  "round": "round02",
+ "once-upon-a-tale": {
+  "height": 3000,
+  "original": "once-upon-a-tale.png",
+  "release": "remade-2026",
+  "source": "n/src/once-upon-a-tale.html",
   "width": 2000
  },
- "odd-toxin-cabinet": {
-  "height": 3200,
-  "html": "round02/odd/src/toxin-cabinet.html",
-  "round": "round02",
+ "one-call": {
+  "height": 3000,
+  "original": "one-call.png",
+  "release": "remade-2026",
+  "source": "b/src/one-call/",
   "width": 2400
- },
- "odd-vault-wallpaper": {
-  "height": 2796,
-  "html": "round02/odd/src/vault-wallpaper.html",
-  "round": "round02",
-  "width": 1290
  },
  "one-dot-one-structure": {
   "film": true,
@@ -1253,211 +551,96 @@
   "source": "film.js",
   "width": 1920
  },
- "pocket-fit-check-blueprint": {
+ "ouch": {
   "height": 2000,
-  "html": "round02/pocket/src/fit-check-blueprint.html",
-  "round": "round02",
-  "width": 2000
- },
- "pocket-four-targets-banner": {
-  "height": 1000,
-  "html": "round02/pocket/src/four-targets-banner.html",
-  "round": "round02",
+  "original": "ouch.png",
+  "release": "remade-2026",
+  "source": "i/src/ouch/",
   "width": 3000
  },
- "pocket-kras-slide": {
-  "height": 1080,
-  "html": "round02/pocket/src/kras-slide.html",
-  "round": "round02",
-  "width": 1920
+ "pentagons": {
+  "height": 3400,
+  "original": "pentagons.png",
+  "release": "remade-2026",
+  "source": "h/src/pentagons.html",
+  "width": 2400
  },
- "pocket-lock-and-key": {
+ "playground": {
+  "height": 2860,
+  "original": "playground.png",
+  "release": "remade-2026",
+  "source": "s/src/playground/",
+  "width": 3100
+ },
+ "pore": {
+  "height": 3000,
+  "original": "pore.png",
+  "release": "remade-2026",
+  "source": "d/src/pore/",
+  "width": 2400
+ },
+ "potato-print": {
+  "height": 2800,
+  "original": "potato-print.png",
+  "release": "remade-2026",
+  "source": "g/src/potato-print.html",
+  "width": 2800
+ },
+ "power-stroke": {
   "height": 3200,
-  "html": "round02/pocket/src/lock-and-key.html",
-  "round": "round02",
+  "original": "power-stroke.png",
+  "release": "remade-2026",
+  "source": "m/src/power-stroke/",
   "width": 2400
  },
- "pocket-neon-wallpaper": {
-  "height": 2796,
-  "html": "round02/pocket/src/neon-wallpaper.html",
-  "round": "round02",
-  "width": 1290
- },
- "pocket-oestradiol-bookmark": {
-  "height": 2400,
-  "html": "round02/pocket/src/oestradiol-bookmark.html",
-  "round": "round02",
-  "width": 600
- },
- "pocket-protease-ghost": {
-  "height": 2000,
-  "html": "round02/pocket/src/protease-ghost.html",
-  "round": "round02",
-  "width": 3000
- },
- "pocket-stuck-on-you-sticker": {
-  "height": 2000,
-  "html": "round02/pocket/src/stuck-on-you-sticker.html",
-  "round": "round02",
-  "width": 2000
- },
- "pop-capsid-badge": {
-  "height": 2000,
-  "html": "round01/pop/src/capsid-badge.html",
-  "round": "round01",
-  "width": 2000
- },
- "pop-character-select": {
-  "height": 2000,
-  "html": "round01/pop/src/character-select.html",
-  "round": "round01",
-  "width": 3000
- },
- "pop-comic-cover": {
+ "purple": {
   "height": 3200,
-  "html": "round01/pop/src/comic-cover.html",
-  "round": "round01",
+  "original": "purple.png",
+  "release": "remade-2026",
+  "source": "g/src/purple.html",
   "width": 2400
  },
- "pop-comic-strip": {
-  "height": 1000,
-  "html": "round01/pop/src/comic-strip.html",
-  "round": "round01",
-  "width": 3000
+ "pyroptosis": {
+  "height": 2900,
+  "original": "pyroptosis.png",
+  "release": "remade-2026",
+  "source": "i/src/pyroptosis/",
+  "width": 2600
  },
- "pop-halftone-antibody": {
-  "height": 3200,
-  "html": "round01/pop/src/halftone-antibody.html",
-  "round": "round01",
-  "width": 2400
+ "rain": {
+  "height": 1700,
+  "original": "rain.png",
+  "release": "remade-2026",
+  "source": "j/src/rain.html",
+  "width": 3400
  },
- "pop-icon-set": {
-  "height": 1800,
-  "html": "round01/pop/src/icon-set.html",
-  "round": "round01",
-  "width": 2400
+ "rose-window": {
+  "height": 3000,
+  "original": "rose-window.png",
+  "release": "remade-2026",
+  "source": "i/src/rose-window/",
+  "width": 2100
  },
- "pop-phone-wallpaper": {
-  "height": 2796,
-  "html": "round01/pop/src/phone-wallpaper.html",
-  "round": "round01",
-  "width": 1290
- },
- "pop-pop-squares": {
-  "height": 2000,
-  "html": "round01/pop/src/pop-squares.html",
-  "round": "round01",
-  "width": 2000
- },
- "pop-slide-cover": {
-  "height": 1080,
-  "html": "round01/pop/src/slide-cover.html",
-  "round": "round01",
-  "width": 1920
- },
- "pop-title-screen": {
-  "height": 1200,
-  "html": "round01/pop/src/title-screen.html",
-  "round": "round01",
-  "width": 1800
- },
- "rim-a-baubles": {
-  "height": 2000,
-  "html": "round07/a/src/baubles.html",
-  "round": "round07",
-  "width": 3000
- },
- "rim-a-chandelier": {
-  "height": 3200,
-  "html": "round07/a/src/chandelier.html",
-  "round": "round07",
-  "width": 2400
- },
- "rim-a-vitrine": {
-  "height": 2000,
-  "html": "round07/a/src/vitrine.html",
-  "round": "round07",
-  "width": 3000
- },
- "rim-b-icicles": {
-  "height": 1600,
-  "html": "round07/b/src/icicles.html",
-  "round": "round07",
-  "width": 3000
- },
- "rim-b-rain-window": {
-  "height": 3200,
-  "html": "round07/b/src/rain-window.html",
-  "round": "round07",
-  "width": 2400
- },
- "rim-b-soap-bubbles": {
-  "height": 2400,
-  "html": "round07/b/src/soap-bubbles.html",
-  "round": "round07",
-  "width": 2400
- },
- "rim-c-confidence-transect": {
-  "height": 3200,
-  "round": "round07",
-  "width": 2400
- },
- "rim-c-glass-dial": {
-  "height": 2400,
-  "round": "round07",
-  "width": 2400
- },
- "rim-c-ul4-atlas": {
-  "height": 3200,
-  "round": "round07",
-  "width": 2400
- },
- "rim-d-front-page": {
-  "height": 3200,
-  "html": "round07/d/src/front-page.html",
-  "round": "round07",
-  "width": 2400
- },
- "rim-d-press-sheet": {
-  "height": 1560,
-  "html": "round07/d/src/press-sheet.html",
-  "round": "round07",
-  "width": 3000
- },
- "rim-d-pulp": {
-  "height": 3200,
-  "html": "round07/d/src/pulp.html",
-  "round": "round07",
-  "width": 2400
- },
- "rim-e-hoop": {
-  "height": 2000,
-  "html": "round07/e/src/hoop.html",
-  "round": "round07",
-  "width": 2000
- },
- "rim-e-knot-board": {
-  "height": 2400,
-  "html": "round07/e/src/knot-board.html",
-  "round": "round07",
+ "rush-hour": {
+  "height": 1400,
+  "original": "rush-hour.png",
+  "release": "remade-2026",
+  "source": "m/src/rush-hour/",
   "width": 3200
  },
- "rim-e-true-knot": {
-  "height": 3000,
-  "html": "round07/e/src/true-knot.html",
-  "round": "round07",
-  "width": 2400
- },
- "rim-f-conservatory": {
-  "height": 2000,
-  "html": "round07/f/src/conservatory.html",
-  "round": "round07",
+ "safety-match": {
+  "height": 2100,
+  "original": "safety-match.png",
+  "release": "remade-2026",
+  "source": "e/src/safety-match/",
   "width": 3000
  },
- "rim-f-midnight-elevation": {
-  "height": 1600,
-  "round": "round07",
-  "width": 3840
+ "say-no": {
+  "height": 2000,
+  "original": "say-no.png",
+  "release": "remade-2026",
+  "source": "q/src/say-no.html",
+  "width": 3000
  },
  "set-a-plate": {
   "height": 2000,
@@ -1465,104 +648,18 @@
   "round": "round09",
   "width": 2000
  },
- "set-a-proofs": {
-  "height": 2000,
-  "html": "round09/a/src/proofs.html",
-  "round": "round09",
-  "width": 3000
- },
- "set-a-study": {
-  "height": 3200,
-  "html": "round09/a/src/study.html",
-  "round": "round09",
-  "width": 2400
- },
- "set-b-proof": {
-  "height": 2480,
-  "html": "round09/b/src/proof.html",
-  "round": "round09",
-  "width": 4200
- },
- "set-b-riso": {
-  "height": 3200,
-  "html": "round09/b/src/riso.html",
-  "round": "round09",
-  "width": 2400
- },
- "set-c-low-tide": {
-  "height": 1500,
-  "round": "round09",
-  "width": 3600
- },
- "set-c-snow-globes": {
-  "height": 1640,
-  "round": "round09",
-  "width": 3600
- },
- "set-c-the-bridge": {
-  "height": 2760,
-  "round": "round09",
-  "width": 2000
- },
- "set-d-chess": {
-  "height": 4300,
-  "html": "round09/d/src/chess.html",
-  "round": "round09",
-  "width": 3800
- },
- "set-d-trees": {
+ "shadows": {
   "height": 2250,
-  "html": "round09/d/src/trees.html",
-  "round": "round09",
-  "width": 6600
- },
- "set-e-abacus": {
-  "height": 3200,
-  "html": "round09/e/src/abacus.html",
-  "round": "round09",
-  "width": 2400
- },
- "set-e-beads": {
-  "height": 2400,
-  "html": "round09/e/src/beads.html",
-  "round": "round09",
-  "width": 2400
- },
- "set-e-pool": {
-  "height": 2000,
-  "html": "round09/e/src/pool.html",
-  "round": "round09",
+  "original": "shadows.png",
+  "release": "remade-2026",
+  "source": "h/src/shadows.html",
   "width": 3000
- },
- "set-f-benday-glass": {
-  "height": 2000,
-  "html": "round09/f/src/benday-glass.html",
-  "round": "round09",
-  "width": 2000
- },
- "set-f-filament-banner": {
-  "height": 1000,
-  "html": "round09/f/src/filament-banner.html",
-  "round": "round09",
-  "width": 3000
- },
- "set-f-laccase-hero": {
-  "height": 3200,
-  "html": "round09/f/src/laccase-hero.html",
-  "round": "round09",
-  "width": 2400
  },
  "shape-antibody-papercut": {
   "height": 2400,
   "html": "round01/shape/src/antibody-papercut.html",
   "round": "round01",
   "width": 2400
- },
- "shape-channel-pattern": {
-  "height": 2000,
-  "html": "round01/shape/src/channel-pattern.html",
-  "round": "round01",
-  "width": 2000
  },
  "shape-channel-quarters": {
   "height": 2000,
@@ -1576,119 +673,82 @@
   "round": "round01",
   "width": 2400
  },
- "shape-collagen-bookmark": {
-  "height": 2400,
-  "html": "round01/shape/src/collagen-bookmark.html",
-  "round": "round01",
-  "width": 600
+ "shelter": {
+  "height": 1800,
+  "original": "shelter.png",
+  "release": "remade-2026",
+  "source": "l/src/shelter.html",
+  "width": 3200
  },
- "shape-dna-frieze": {
-  "height": 1000,
-  "html": "round01/shape/src/dna-frieze.html",
-  "round": "round01",
+ "side-b": {
+  "height": 3000,
+  "original": "side-b.png",
+  "release": "remade-2026",
+  "source": "n/src/side-b.html",
   "width": 3000
  },
- "shape-nine-folds": {
+ "six-nil": {
   "height": 2000,
-  "html": "round01/shape/src/nine-folds.html",
-  "round": "round01",
-  "width": 2000
+  "original": "six-nil.png",
+  "release": "remade-2026",
+  "source": "e/src/six-nil/",
+  "width": 3200
  },
- "shape-one-scale": {
-  "height": 2000,
-  "html": "round01/shape/src/one-scale.html",
-  "round": "round01",
-  "width": 3000
+ "snakes": {
+  "height": 3120,
+  "original": "snakes.png",
+  "release": "remade-2026",
+  "source": "r/src/snakes.html",
+  "width": 2800
  },
- "shape-photosystem-map": {
-  "height": 1200,
-  "html": "round01/shape/src/photosystem-map.html",
-  "round": "round01",
-  "width": 1800
- },
- "shape-ribosome-cover": {
-  "height": 1080,
-  "html": "round01/shape/src/ribosome-cover.html",
-  "round": "round01",
-  "width": 1920
- },
- "shape-zika-seal": {
-  "height": 2000,
-  "html": "round01/shape/src/zika-seal.html",
-  "round": "round01",
-  "width": 2000
- },
- "studio-banner-antibody": {
-  "height": 1000,
-  "html": "round01/studio/src/banner-antibody.html",
-  "round": "round01",
-  "width": 3000
- },
- "studio-circle-lh2": {
-  "height": 2000,
-  "html": "round01/studio/src/circle-lh2.html",
-  "round": "round01",
-  "width": 2000
- },
- "studio-cover-rotary": {
+ "snap": {
   "height": 3200,
-  "html": "round01/studio/src/cover-rotary.html",
-  "round": "round01",
+  "original": "snap.png",
+  "release": "remade-2026",
+  "source": "q/src/snap.html",
   "width": 2400
  },
- "studio-gpcr-poster": {
-  "height": 3200,
-  "html": "round01/studio/src/gpcr-poster.html",
-  "round": "round01",
+ "snowdrop": {
+  "height": 3000,
+  "original": "snowdrop.png",
+  "release": "remade-2026",
+  "source": "i/src/snowdrop/",
   "width": 2400
  },
- "studio-kcsa-membrane": {
-  "height": 2000,
-  "html": "round01/studio/src/kcsa-membrane.html",
-  "round": "round01",
-  "width": 2000
+ "someone-had-coffee": {
+  "height": 1800,
+  "original": "someone-had-coffee.png",
+  "release": "remade-2026",
+  "source": "e/src/someone-had-coffee/",
+  "width": 3200
  },
- "studio-kinesin-postcard": {
-  "height": 1200,
-  "html": "round01/studio/src/kinesin-postcard.html",
-  "round": "round01",
-  "width": 1800
+ "spot-the-difference": {
+  "height": 3280,
+  "original": "spot-the-difference.png",
+  "release": "remade-2026",
+  "source": "l/src/spot-the-difference.html",
+  "width": 2600
  },
- "studio-lh2-flatlay": {
-  "height": 2400,
-  "html": "round01/studio/src/lh2-flatlay.html",
-  "round": "round01",
+ "sputnik": {
+  "height": 3000,
+  "original": "sputnik.png",
+  "release": "remade-2026",
+  "source": "r/src/sputnik.html",
+  "width": 2100
+ },
+ "take-your-time": {
+  "height": 2600,
+  "original": "take-your-time.png",
+  "release": "remade-2026",
+  "source": "m/src/take-your-time/",
+  "width": 2600
+ },
+ "that-smell-after-rain": {
+  "height": 3000,
+  "original": "that-smell-after-rain.png",
+  "release": "remade-2026",
+  "source": "p/src/that-smell-after-rain/",
   "width": 2400
- },
- "studio-phone-spike": {
-  "height": 2796,
-  "html": "round01/studio/src/phone-spike.html",
-  "round": "round01",
-  "width": 1290
- },
- "studio-slide-colour": {
-  "height": 1080,
-  "html": "round01/studio/src/slide-colour.html",
-  "round": "round01",
-  "width": 1920
- },
- "studio-slide-dark": {
-  "height": 1080,
-  "html": "round01/studio/src/slide-dark.html",
-  "round": "round01",
-  "width": 1920
- },
- "studio-slide-light": {
-  "height": 1080,
-  "html": "round01/studio/src/slide-light.html",
-  "round": "round01",
-  "width": 1920
- },
- "studio-square-aquaporin": {
-  "height": 2000,
-  "html": "round01/studio/src/square-aquaporin.html",
-  "round": "round01",
-  "width": 2000
  },
  "the-climb": {
   "film": true,
@@ -1699,252 +759,108 @@
   "source": "climb.js",
   "width": 1920
  },
- "through-a-blackboard": {
-  "height": 2000,
-  "html": "round03/a/src/blackboard.html",
-  "round": "round03",
-  "width": 3000
+ "the-kiss": {
+  "height": 3000,
+  "original": "the-kiss.png",
+  "release": "remade-2026",
+  "source": "l/src/the-kiss.html",
+  "width": 2600
  },
- "through-a-glass-capsid": {
-  "height": 2400,
-  "html": "round03/a/src/glass-capsid.html",
-  "round": "round03",
-  "width": 2400
- },
- "through-a-lockscreen": {
-  "height": 2796,
-  "html": "round03/a/src/lockscreen.html",
-  "round": "round03",
-  "width": 1290
- },
- "through-a-nothing-to-declare": {
-  "height": 1600,
-  "html": "round03/a/src/nothing-to-declare.html",
-  "round": "round03",
-  "width": 2400
- },
- "through-a-sorry-were-closed": {
-  "height": 2000,
-  "html": "round03/a/src/sorry-were-closed.html",
-  "round": "round03",
-  "width": 2000
- },
- "through-a-whats-inside": {
+ "the-pea": {
   "height": 3200,
-  "html": "round03/a/src/whats-inside.html",
-  "round": "round03",
+  "original": "the-pea.png",
+  "release": "remade-2026",
+  "source": "l/src/the-pea.html",
   "width": 2400
  },
- "through-b-blackboard": {
-  "height": 2000,
-  "html": "round03/b/src/blackboard.html",
-  "round": "round03",
-  "width": 3000
- },
- "through-b-dial": {
-  "height": 2400,
-  "html": "round03/b/src/dial.html",
-  "round": "round03",
-  "width": 2400
- },
- "through-b-live-wire": {
-  "height": 1000,
-  "html": "round03/b/src/live-wire.html",
-  "round": "round03",
-  "width": 3000
- },
- "through-b-what-it-holds": {
-  "height": 3200,
-  "html": "round03/b/src/what-it-holds.html",
-  "round": "round03",
-  "width": 2400
- },
- "through-c-amber": {
-  "height": 2400,
-  "html": "round03/c/src/amber.html",
-  "round": "round03",
-  "width": 2400
- },
- "through-c-four-layers": {
-  "height": 2000,
-  "html": "round03/c/src/four-layers.html",
-  "round": "round03",
-  "width": 3000
- },
- "through-c-radiograph": {
-  "height": 3200,
-  "html": "round03/c/src/radiograph.html",
-  "round": "round03",
-  "width": 2400
- },
- "through-c-specials": {
-  "height": 2000,
-  "html": "round03/c/src/specials.html",
-  "round": "round03",
-  "width": 2000
- },
- "through-d-amber": {
-  "height": 2000,
-  "html": "round03/d/src/amber.html",
-  "round": "round03",
-  "width": 2000
- },
- "through-d-anatomy": {
-  "height": 3200,
-  "html": "round03/d/src/anatomy.html",
-  "round": "round03",
-  "width": 2400
- },
- "through-d-assorted": {
-  "height": 2000,
-  "html": "round03/d/src/assorted.html",
-  "round": "round03",
-  "width": 2000
- },
- "through-d-liver-bar": {
-  "height": 2000,
-  "html": "round03/d/src/liver-bar.html",
-  "round": "round03",
-  "width": 2000
- },
- "through-e-cafe-board": {
-  "height": 2000,
-  "html": "round03/e/src/cafe-board.html",
-  "round": "round03",
-  "width": 2000
- },
- "through-e-progressive-proofs": {
-  "height": 1000,
-  "html": "round03/e/src/progressive-proofs.html",
-  "round": "round03",
-  "width": 3000
- },
- "through-e-rose-window": {
-  "height": 2400,
-  "html": "round03/e/src/rose-window.html",
-  "round": "round03",
-  "width": 2400
- },
- "through-e-x-ray-specs": {
-  "height": 1200,
-  "html": "round03/e/src/x-ray-specs.html",
-  "round": "round03",
-  "width": 1800
- },
- "through-f-inclusions": {
+ "three-fingers": {
   "height": 2600,
-  "html": "round03/f/src/inclusions.html",
-  "round": "round03",
+  "original": "three-fingers.png",
+  "release": "remade-2026",
+  "source": "j/src/three-fingers.html",
   "width": 2400
  },
- "through-f-matryoshka": {
-  "height": 1300,
-  "html": "round03/f/src/matryoshka.html",
-  "round": "round03",
+ "threes-a-complex": {
+  "height": 2120,
+  "original": "threes-a-complex.png",
+  "release": "remade-2026",
+  "source": "l/src/threes-a-complex.html",
   "width": 3200
  },
- "through-f-tabula": {
-  "height": 3200,
-  "html": "round03/f/src/tabula.html",
-  "round": "round03",
-  "width": 2400
+ "to-let": {
+  "height": 2400,
+  "original": "to-let.png",
+  "release": "remade-2026",
+  "source": "f/src/to-let/",
+  "width": 3200
  },
- "through-f-vacancy": {
-  "height": 2796,
-  "html": "round03/f/src/vacancy.html",
-  "round": "round03",
-  "width": 1290
- },
- "turn-a-clock": {
-  "height": 3200,
-  "html": "round10/a/src/clock.html",
-  "round": "round10",
-  "width": 2400
- },
- "turn-a-poles": {
-  "height": 2000,
-  "html": "round10/a/src/poles.html",
-  "round": "round10",
-  "width": 3000
- },
- "turn-a-wheel": {
-  "height": 3000,
-  "html": "round10/a/src/wheel.html",
-  "round": "round10",
-  "width": 2400
+ "toll": {
+  "height": 2072,
+  "original": "toll.png",
+  "release": "remade-2026",
+  "source": "g/src/wave.html",
+  "width": 3200
  },
  "turn-b-nine-inks": {
   "height": 2400,
   "round": "round10",
   "width": 2400
  },
- "turn-b-screen-test": {
-  "height": 1700,
-  "round": "round10",
-  "width": 3200
- },
- "turn-b-torpedo": {
-  "height": 2560,
-  "html": "round10/b/src/torpedo.html",
-  "round": "round10",
-  "width": 1600
- },
- "turn-c-flip-book": {
-  "height": 3400,
-  "round": "round10",
+ "twelve-jewels": {
+  "height": 3000,
+  "original": "twelve-jewels.png",
+  "release": "remade-2026",
+  "source": "f/src/twelve-jewels/",
   "width": 2400
  },
- "turn-c-heads-or-tails": {
-  "height": 1800,
-  "round": "round10",
-  "width": 3200
- },
- "turn-c-spot-the-difference": {
-  "height": 3440,
-  "round": "round10",
-  "width": 2400
- },
- "turn-d-mushrooms": {
-  "height": 2100,
-  "html": "round10/d/src/mushrooms.html",
-  "round": "round10",
-  "width": 3300
- },
- "turn-d-rule": {
-  "height": 3500,
-  "html": "round10/d/src/rule.html",
-  "round": "round10",
-  "width": 2700
- },
- "turn-e-lacquer-lid": {
-  "height": 2400,
-  "html": "round10/e/src/lacquer-lid.html",
-  "round": "round10",
-  "width": 2400
- },
- "turn-e-scratchboard": {
-  "height": 3200,
-  "html": "round10/e/src/scratchboard.html",
-  "round": "round10",
-  "width": 2400
- },
- "turn-e-stock-and-ink": {
+ "two-by-two": {
   "height": 2000,
-  "html": "round10/e/src/stock-and-ink.html",
-  "round": "round10",
-  "width": 3000
+  "original": "two-by-two.png",
+  "release": "remade-2026",
+  "source": "h/src/two-by-two.html",
+  "width": 3200
  },
- "turn-f-bout": {
+ "vase": {
+  "height": 2800,
+  "original": "vase.png",
+  "release": "remade-2026",
+  "source": "o/src/vase/",
+  "width": 2800
+ },
+ "wait-for-gfp": {
+  "height": 4200,
+  "original": "wait-for-gfp.png",
+  "release": "remade-2026",
+  "source": "a/src/wait-for-gfp.html",
+  "width": 2200
+ },
+ "waterfall": {
   "height": 3200,
-  "html": "round10/f/src/bout.html",
-  "round": "round10",
-  "width": 2400
+  "original": "waterfall.png",
+  "release": "remade-2026",
+  "source": "i/src/waterfall/",
+  "width": 1500
  },
- "turn-f-sixteen": {
-  "height": 3880,
-  "html": "round10/f/src/sixteen.html",
-  "round": "round10",
-  "width": 2400
+ "whale": {
+  "height": 2600,
+  "original": "whale.png",
+  "release": "remade-2026",
+  "source": "k/src/whale.html",
+  "width": 3600
+ },
+ "wheel-of-death": {
+  "height": 3000,
+  "original": "wheel-of-death.png",
+  "release": "remade-2026",
+  "source": "c/src/wheel-of-death/",
+  "width": 2000
+ },
+ "which-way-is-up": {
+  "height": 3000,
+  "original": "which-way-is-up.png",
+  "release": "remade-2026",
+  "source": "n/src/which-way-is-up.html",
+  "width": 3000
  },
  "xmas-advent-wreath": {
   "height": 3000,
@@ -2294,5 +1210,12 @@
   "release": "christmas-2026",
   "source": "the-molecule-itself/b2/skis.html",
   "width": 2000
+ },
+ "you-first": {
+  "height": 1900,
+  "original": "you-first.png",
+  "release": "remade-2026",
+  "source": "s/src/you-first/",
+  "width": 3200
  }
 }

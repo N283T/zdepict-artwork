@@ -19,6 +19,11 @@ command-line tool that draws biomolecular structures and small molecules.
 **A History of Seeing Molecules**: structural biology from 1912 to 2022, a film of 3 min 24 s.
 
 <table>
+<tr><td width="33%" valign="top"><a href="artwork/snap.jpg"><img src="artwork/snap.jpg" alt="SNAP!"></a><br>SNAP!</td><td width="33%" valign="top"><a href="artwork/shadows.jpg"><img src="artwork/shadows.jpg" alt="The mouse and the mammoth"></a><br>The mouse and the mammoth</td><td width="33%" valign="top"><a href="artwork/side-b.jpg"><img src="artwork/side-b.jpg" alt="Side B-DNA"></a><br>Side B-DNA</td></tr>
+<tr><td width="33%" valign="top"><a href="artwork/the-kiss.jpg"><img src="artwork/the-kiss.jpg" alt="The kiss"></a><br>The kiss</td><td width="33%" valign="top"><a href="artwork/which-way-is-up.jpg"><img src="artwork/which-way-is-up.jpg" alt="Which way is up?"></a><br>Which way is up?</td><td width="33%" valign="top"><a href="artwork/night-market.jpg"><img src="artwork/night-market.jpg" alt="Night market"></a><br>Night market</td></tr>
+</table>
+
+<table>
 <tr><td width="33%" valign="top"><a href="https://github.com/N283T/zdepict-artwork/releases/download/christmas-2026/xmas-film-every-year.mp4"><img src="artwork/xmas-film-every-year.jpg" alt="Every year."></a><br>Every year.</td><td width="33%" valign="top"><a href="https://github.com/N283T/zdepict-artwork/releases/download/christmas-2026/xmas-film-socks.mp4"><img src="artwork/xmas-film-socks.jpg" alt="Socks"></a><br>Socks</td><td width="33%" valign="top"><a href="https://github.com/N283T/zdepict-artwork/releases/download/christmas-2026/xmas-film-the-x-in-xmas.mp4"><img src="artwork/xmas-film-the-x-in-xmas.jpg" alt="The X in Xmas"></a><br>The X in Xmas</td></tr>
 <tr><td width="33%" valign="top"><a href="artwork/xmas-robin.jpg"><img src="artwork/xmas-robin.jpg" alt="A Robin, Made of Robin"></a><br>A Robin, Made of Robin</td><td width="33%" valign="top"><a href="artwork/xmas-advent-wreath.jpg"><img src="artwork/xmas-advent-wreath.jpg" alt="Advent Wreath"></a><br>Advent Wreath</td><td width="33%" valign="top"><a href="artwork/xmas-the-twelve-folds.jpg"><img src="artwork/xmas-the-twelve-folds.jpg" alt="The Twelve Folds of Christmas"></a><br>The Twelve Folds of Christmas</td></tr>
 <tr><td width="33%" valign="top"><a href="artwork/xmas-arcimboldo-santa.jpg"><img src="artwork/xmas-arcimboldo-santa.jpg" alt="Arcimboldo Santa"></a><br>Arcimboldo Santa</td><td width="33%" valign="top"><a href="artwork/xmas-jumper.jpg"><img src="artwork/xmas-jumper.jpg" alt="The Christmas Jumper"></a><br>The Christmas Jumper</td><td width="33%" valign="top"><a href="artwork/xmas-stuck.jpg"><img src="artwork/xmas-stuck.jpg" alt="Stuck!"></a><br>Stuck!</td></tr>
@@ -38,8 +43,9 @@ scientific errors may remain: enjoy them as art, not as a reference.
 | `pieces.json` | size of each piece, and the release that holds its original |
 | [Releases](https://github.com/N283T/zdepict-artwork/releases) | full-size originals, films and working files, one release per set |
 
-The originals and working files of the pieces older than this repository are in
-two releases of zdepict:
+The first collection, 321 pieces, was remade in December 2026: twelve of them stay
+in `artwork.md`, and the originals and working files of all are in two releases
+of zdepict:
 [artwork-originals](https://github.com/N283T/zdepict/releases/tag/artwork-originals)
 and
 [artwork-2026-12](https://github.com/N283T/zdepict/releases/tag/artwork-2026-12).
