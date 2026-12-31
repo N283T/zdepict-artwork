@@ -6,11 +6,12 @@ command-line tool that draws biomolecular structures and small molecules.
 **[Browse them all](https://n283t.github.io/zdepict/docs/artwork/)**, or read
 [artwork.md](artwork.md) here on GitHub.
 
-**New Year 2027**, the year of the sheep: 20 pictures.
+**New Year 2027**, the year of the sheep: 20 pictures and 13 cards.
 
 <table>
 <tr><td width="33%" valign="top"><a href="artwork/ny-first-sunrise.jpg"><img src="artwork/ny-first-sunrise.jpg" alt="First sunrise"></a><br>First sunrise</td><td width="33%" valign="top"><a href="artwork/ny-medetai.jpg"><img src="artwork/ny-medetai.jpg" alt="Medetai"></a><br>Medetai</td><td width="33%" valign="top"><a href="artwork/ny-lucky-bag.jpg"><img src="artwork/ny-lucky-bag.jpg" alt="Lucky bag"></a><br>Lucky bag</td></tr>
 <tr><td width="33%" valign="top"><a href="artwork/ny-hitsuji.jpg"><img src="artwork/ny-hitsuji.jpg" alt="Hitsuji: “sheep”, in three protein chains"></a><br>Hitsuji: “sheep”, in three protein chains</td><td width="33%" valign="top"><a href="artwork/ny-sleeping-sheep.jpg"><img src="artwork/ny-sleeping-sheep.jpg" alt="The sheep of the year, asleep"></a><br>The sheep of the year, asleep</td><td width="33%" valign="top"><a href="artwork/ny-first-of-the-month.jpg"><img src="artwork/ny-first-of-the-month.jpg" alt="The first of the month"></a><br>The first of the month</td></tr>
+<tr><td width="33%" valign="top"><a href="artwork/nengajo-kikko.jpg"><img src="artwork/nengajo-kikko.jpg" alt="Tortoiseshell"></a><br>Tortoiseshell</td><td width="33%" valign="top"><a href="artwork/nengajo-waves.jpg"><img src="artwork/nengajo-waves.jpg" alt="Blue waves"></a><br>Blue waves</td><td width="33%" valign="top"><a href="artwork/nengajo-plum.jpg"><img src="artwork/nengajo-plum.jpg" alt="Red and white plum"></a><br>Red and white plum</td></tr>
 </table>
 
 <table>

@@ -560,6 +560,97 @@
   "round": "round02",
   "width": 2000
  },
+ "nengajo-2027": {
+  "height": 3552,
+  "original": "nengajo-2027.png",
+  "release": "nengajo-2027",
+  "source": "gen.py",
+  "width": 2400
+ },
+ "nengajo-crests": {
+  "height": 3552,
+  "original": "nengajo-crests.png",
+  "release": "nengajo-2027",
+  "source": "gen.py",
+  "width": 2400
+ },
+ "nengajo-family": {
+  "height": 2400,
+  "original": "nengajo-family.png",
+  "release": "nengajo-2027",
+  "source": "gen.py",
+  "width": 3552
+ },
+ "nengajo-fans": {
+  "height": 3552,
+  "original": "nengajo-fans.png",
+  "release": "nengajo-2027",
+  "source": "gen.py",
+  "width": 2400
+ },
+ "nengajo-flock": {
+  "height": 3552,
+  "original": "nengajo-flock.png",
+  "release": "nengajo-2027",
+  "source": "gen.py",
+  "width": 2400
+ },
+ "nengajo-gold": {
+  "height": 3552,
+  "original": "nengajo-gold.png",
+  "release": "nengajo-2027",
+  "source": "gen.py",
+  "width": 2400
+ },
+ "nengajo-kikko": {
+  "height": 3552,
+  "original": "nengajo-kikko.png",
+  "release": "nengajo-2027",
+  "source": "gen.py",
+  "width": 2400
+ },
+ "nengajo-pine-bamboo-plum": {
+  "height": 3552,
+  "original": "nengajo-pine-bamboo-plum.png",
+  "release": "nengajo-2027",
+  "source": "gen.py",
+  "width": 2400
+ },
+ "nengajo-plum": {
+  "height": 3552,
+  "original": "nengajo-plum.png",
+  "release": "nengajo-2027",
+  "source": "gen.py",
+  "width": 2400
+ },
+ "nengajo-print": {
+  "height": 3552,
+  "original": "nengajo-print.png",
+  "release": "nengajo-2027",
+  "source": "gen.py",
+  "width": 2400
+ },
+ "nengajo-shimenawa": {
+  "height": 2400,
+  "original": "nengajo-shimenawa.png",
+  "release": "nengajo-2027",
+  "source": "gen.py",
+  "width": 3552
+ },
+ "nengajo-sun": {
+  "height": 3552,
+  "original": "nengajo-sun.png",
+  "release": "nengajo-2027",
+  "source": "gen.py",
+  "width": 2400
+ },
+ "nengajo-waves": {
+  "height": 3552,
+  "original": "nengajo-waves.png",
+  "release": "nengajo-2027",
+  "source": "gen.py",
+  "width": 2400
+ },
  "nested": {
   "height": 3240,
   "original": "nested.png",
