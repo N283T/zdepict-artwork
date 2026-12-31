@@ -932,6 +932,23 @@
   "source": "odd.js",
   "width": 1920
  },
+ "omikuji": {
+  "film": true,
+  "height": 1000,
+  "loop": true,
+  "original": "omikuji.mp4",
+  "release": "omikuji-2027",
+  "seconds": 4.0,
+  "source": "om.html",
+  "width": 800
+ },
+ "omikuji-slips": {
+  "height": 3100,
+  "original": "omikuji-slips.png",
+  "release": "omikuji-2027",
+  "source": "om.html",
+  "width": 5000
+ },
  "once-around": {
   "height": 700,
   "original": "once-around.png",

@@ -6,13 +6,14 @@ command-line tool that draws biomolecular structures and small molecules.
 **[Browse them all](https://n283t.github.io/zdepict/docs/artwork/)**, or read
 [artwork.md](artwork.md) here on GitHub.
 
-**New Year 2027**, the year of the sheep: 20 pictures and 25 cards.
+**New Year 2027**, the year of the sheep: 20 pictures and 25 cards, and paper fortunes (omikuji).
 
 <table>
 <tr><td width="33%" valign="top"><a href="artwork/ny-first-sunrise.jpg"><img src="artwork/ny-first-sunrise.jpg" alt="First sunrise"></a><br>First sunrise</td><td width="33%" valign="top"><a href="artwork/ny-medetai.jpg"><img src="artwork/ny-medetai.jpg" alt="Medetai"></a><br>Medetai</td><td width="33%" valign="top"><a href="artwork/ny-lucky-bag.jpg"><img src="artwork/ny-lucky-bag.jpg" alt="Lucky bag"></a><br>Lucky bag</td></tr>
 <tr><td width="33%" valign="top"><a href="artwork/ny-hitsuji.jpg"><img src="artwork/ny-hitsuji.jpg" alt="Hitsuji: “sheep”, in three protein chains"></a><br>Hitsuji: “sheep”, in three protein chains</td><td width="33%" valign="top"><a href="artwork/ny-sleeping-sheep.jpg"><img src="artwork/ny-sleeping-sheep.jpg" alt="The sheep of the year, asleep"></a><br>The sheep of the year, asleep</td><td width="33%" valign="top"><a href="artwork/ny-first-of-the-month.jpg"><img src="artwork/ny-first-of-the-month.jpg" alt="The first of the month"></a><br>The first of the month</td></tr>
 <tr><td width="33%" valign="top"><a href="artwork/nengajo-kikko.jpg"><img src="artwork/nengajo-kikko.jpg" alt="Tortoiseshell"></a><br>Tortoiseshell</td><td width="33%" valign="top"><a href="artwork/nengajo-waves.jpg"><img src="artwork/nengajo-waves.jpg" alt="Blue waves"></a><br>Blue waves</td><td width="33%" valign="top"><a href="artwork/nengajo-plum.jpg"><img src="artwork/nengajo-plum.jpg" alt="Red and white plum"></a><br>Red and white plum</td></tr>
 <tr><td width="33%" valign="top"><a href="artwork/nengajo-thread.jpg"><img src="artwork/nengajo-thread.jpg" alt="Golden thread"></a><br>Golden thread</td><td width="33%" valign="top"><a href="artwork/nengajo-riso.jpg"><img src="artwork/nengajo-riso.jpg" alt="Two inks"></a><br>Two inks</td><td width="33%" valign="top"><a href="artwork/nengajo-fluffy.jpg"><img src="artwork/nengajo-fluffy.jpg" alt="One big fluffy sheep"></a><br>One big fluffy sheep</td></tr>
+<tr><td width="33%" valign="top"><a href="https://github.com/N283T/zdepict-artwork/releases/download/omikuji-2027/omikuji.mp4"><img src="artwork/omikuji.jpg" alt="Fifty fortunes, a loop"></a><br>Fifty fortunes, a loop</td><td width="33%" valign="top"><a href="artwork/omikuji-slips.jpg"><img src="artwork/omikuji-slips.jpg" alt="All fifty fortunes"></a><br>All fifty fortunes</td><td width="33%"></td></tr>
 </table>
 
 <table>
