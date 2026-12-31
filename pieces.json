@@ -567,11 +567,32 @@
   "source": "gen.py",
   "width": 2400
  },
+ "nengajo-biscuits": {
+  "height": 3552,
+  "original": "nengajo-biscuits.png",
+  "release": "nengajo-2027-b",
+  "source": "gen2.py",
+  "width": 2400
+ },
  "nengajo-crests": {
   "height": 3552,
   "original": "nengajo-crests.png",
   "release": "nengajo-2027",
   "source": "gen.py",
+  "width": 2400
+ },
+ "nengajo-cutpaper": {
+  "height": 3552,
+  "original": "nengajo-cutpaper.png",
+  "release": "nengajo-2027-b",
+  "source": "gen2.py",
+  "width": 2400
+ },
+ "nengajo-deco": {
+  "height": 3552,
+  "original": "nengajo-deco.png",
+  "release": "nengajo-2027-b",
+  "source": "gen2.py",
   "width": 2400
  },
  "nengajo-family": {
@@ -588,11 +609,25 @@
   "source": "gen.py",
   "width": 2400
  },
+ "nengajo-first-dream": {
+  "height": 3552,
+  "original": "nengajo-first-dream.png",
+  "release": "nengajo-2027-b",
+  "source": "gen2.py",
+  "width": 2400
+ },
  "nengajo-flock": {
   "height": 3552,
   "original": "nengajo-flock.png",
   "release": "nengajo-2027",
   "source": "gen.py",
+  "width": 2400
+ },
+ "nengajo-fluffy": {
+  "height": 3552,
+  "original": "nengajo-fluffy.png",
+  "release": "nengajo-2027-b",
+  "source": "gen2.py",
   "width": 2400
  },
  "nengajo-gold": {
@@ -609,11 +644,25 @@
   "source": "gen.py",
   "width": 2400
  },
+ "nengajo-mochi": {
+  "height": 3552,
+  "original": "nengajo-mochi.png",
+  "release": "nengajo-2027-b",
+  "source": "gen2.py",
+  "width": 2400
+ },
  "nengajo-pine-bamboo-plum": {
   "height": 3552,
   "original": "nengajo-pine-bamboo-plum.png",
   "release": "nengajo-2027",
   "source": "gen.py",
+  "width": 2400
+ },
+ "nengajo-pixel": {
+  "height": 3552,
+  "original": "nengajo-pixel.png",
+  "release": "nengajo-2027-b",
+  "source": "gen2.py",
   "width": 2400
  },
  "nengajo-plum": {
@@ -630,6 +679,27 @@
   "source": "gen.py",
   "width": 2400
  },
+ "nengajo-relief": {
+  "height": 3552,
+  "original": "nengajo-relief.png",
+  "release": "nengajo-2027-b",
+  "source": "gen2.py",
+  "width": 2400
+ },
+ "nengajo-ring": {
+  "height": 3552,
+  "original": "nengajo-ring.png",
+  "release": "nengajo-2027-b",
+  "source": "gen2.py",
+  "width": 2400
+ },
+ "nengajo-riso": {
+  "height": 3552,
+  "original": "nengajo-riso.png",
+  "release": "nengajo-2027-b",
+  "source": "gen2.py",
+  "width": 2400
+ },
  "nengajo-shimenawa": {
   "height": 2400,
   "original": "nengajo-shimenawa.png",
@@ -637,11 +707,25 @@
   "source": "gen.py",
   "width": 3552
  },
+ "nengajo-stickers": {
+  "height": 3552,
+  "original": "nengajo-stickers.png",
+  "release": "nengajo-2027-b",
+  "source": "gen2.py",
+  "width": 2400
+ },
  "nengajo-sun": {
   "height": 3552,
   "original": "nengajo-sun.png",
   "release": "nengajo-2027",
   "source": "gen.py",
+  "width": 2400
+ },
+ "nengajo-thread": {
+  "height": 3552,
+  "original": "nengajo-thread.png",
+  "release": "nengajo-2027-b",
+  "source": "gen2.py",
   "width": 2400
  },
  "nengajo-waves": {
