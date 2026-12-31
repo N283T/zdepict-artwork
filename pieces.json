@@ -608,6 +608,146 @@
   "round": "round02",
   "width": 2000
  },
+ "ny-barrel": {
+  "height": 3552,
+  "original": "ny-barrel.png",
+  "release": "new-year-2027",
+  "source": "a/src/barrel/",
+  "width": 2400
+ },
+ "ny-daruma": {
+  "height": 3200,
+  "original": "ny-daruma.png",
+  "release": "new-year-2027",
+  "source": "b/src/daruma/",
+  "width": 2560
+ },
+ "ny-first-of-the-month": {
+  "height": 3900,
+  "original": "ny-first-of-the-month.png",
+  "release": "new-year-2027",
+  "source": "a/src/first-of-the-month/",
+  "width": 2700
+ },
+ "ny-first-sunrise": {
+  "height": 2500,
+  "original": "ny-first-sunrise.png",
+  "release": "new-year-2027",
+  "source": "d/src/hatsuhinode/",
+  "width": 3700
+ },
+ "ny-hitsuji": {
+  "height": 3552,
+  "original": "ny-hitsuji.png",
+  "release": "new-year-2027",
+  "source": "c/src/hitsuji/",
+  "width": 2400
+ },
+ "ny-kadomatsu": {
+  "height": 4000,
+  "original": "ny-kadomatsu.png",
+  "release": "new-year-2027",
+  "source": "b/src/kadomatsu/",
+  "width": 2000
+ },
+ "ny-kagami-mochi": {
+  "height": 2800,
+  "original": "ny-kagami-mochi.png",
+  "release": "new-year-2027",
+  "source": "b/src/kagami-mochi/",
+  "width": 2800
+ },
+ "ny-lucky-bag": {
+  "height": 3000,
+  "original": "ny-lucky-bag.png",
+  "release": "new-year-2027",
+  "source": "e/src/fukubukuro/",
+  "width": 3000
+ },
+ "ny-medetai": {
+  "height": 2520,
+  "original": "ny-medetai.png",
+  "release": "new-year-2027",
+  "source": "c/src/medetai/",
+  "width": 3600
+ },
+ "ny-mizuhiki": {
+  "height": 2400,
+  "original": "ny-mizuhiki.png",
+  "release": "new-year-2027",
+  "source": "e/src/mizuhiki/",
+  "width": 3000
+ },
+ "ny-omikuji": {
+  "height": 3375,
+  "original": "ny-omikuji.png",
+  "release": "new-year-2027",
+  "source": "c/src/omikuji/",
+  "width": 2700
+ },
+ "ny-osechi": {
+  "height": 3240,
+  "original": "ny-osechi.png",
+  "release": "new-year-2027",
+  "source": "c/src/osechi/",
+  "width": 2700
+ },
+ "ny-ram": {
+  "height": 3552,
+  "original": "ny-ram.png",
+  "release": "new-year-2027",
+  "source": "e/src/ram/",
+  "width": 2400
+ },
+ "ny-sheeps-eye": {
+  "height": 3700,
+  "original": "ny-sheeps-eye.png",
+  "release": "new-year-2027",
+  "source": "b/src/sheeps-eye/",
+  "width": 2500
+ },
+ "ny-shuttlecock": {
+  "height": 3800,
+  "original": "ny-shuttlecock.png",
+  "release": "new-year-2027",
+  "source": "a/src/hane/",
+  "width": 1400
+ },
+ "ny-sleeping-sheep": {
+  "height": 3552,
+  "original": "ny-sleeping-sheep.png",
+  "release": "new-year-2027",
+  "source": "d/src/hitsuji/",
+  "width": 2400
+ },
+ "ny-spinning-top": {
+  "height": 2800,
+  "original": "ny-spinning-top.png",
+  "release": "new-year-2027",
+  "source": "d/src/koma/",
+  "width": 2800
+ },
+ "ny-sunflower-sun": {
+  "height": 3120,
+  "original": "ny-sunflower-sun.png",
+  "release": "new-year-2027",
+  "source": "e/src/sunflower-writes-sun/",
+  "width": 2280
+ },
+ "ny-temari": {
+  "height": 3000,
+  "original": "ny-temari.png",
+  "release": "new-year-2027",
+  "source": "a/src/temari/",
+  "width": 3000
+ },
+ "ny-the-ninth": {
+  "height": 3400,
+  "original": "ny-the-ninth.png",
+  "release": "new-year-2027",
+  "source": "d/src/daiku/",
+  "width": 2400
+ },
  "odd-dots": {
   "film": true,
   "height": 1080,

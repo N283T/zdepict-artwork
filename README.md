@@ -6,6 +6,13 @@ command-line tool that draws biomolecular structures and small molecules.
 **[Browse them all](https://n283t.github.io/zdepict/docs/artwork/)**, or read
 [artwork.md](artwork.md) here on GitHub.
 
+**New Year 2027**, the year of the sheep: 20 pictures.
+
+<table>
+<tr><td width="33%" valign="top"><a href="artwork/ny-first-sunrise.jpg"><img src="artwork/ny-first-sunrise.jpg" alt="First sunrise"></a><br>First sunrise</td><td width="33%" valign="top"><a href="artwork/ny-medetai.jpg"><img src="artwork/ny-medetai.jpg" alt="Medetai"></a><br>Medetai</td><td width="33%" valign="top"><a href="artwork/ny-lucky-bag.jpg"><img src="artwork/ny-lucky-bag.jpg" alt="Lucky bag"></a><br>Lucky bag</td></tr>
+<tr><td width="33%" valign="top"><a href="artwork/ny-hitsuji.jpg"><img src="artwork/ny-hitsuji.jpg" alt="Hitsuji: “sheep”, in three protein chains"></a><br>Hitsuji: “sheep”, in three protein chains</td><td width="33%" valign="top"><a href="artwork/ny-sleeping-sheep.jpg"><img src="artwork/ny-sleeping-sheep.jpg" alt="The sheep of the year, asleep"></a><br>The sheep of the year, asleep</td><td width="33%" valign="top"><a href="artwork/ny-first-of-the-month.jpg"><img src="artwork/ny-first-of-the-month.jpg" alt="The first of the month"></a><br>The first of the month</td></tr>
+</table>
+
 <table>
 <tr><td width="33%" valign="top"><a href="https://github.com/N283T/zdepict-artwork/releases/download/pdb-dots-films/the-climb.mp4"><img src="artwork/the-climb.jpg" alt="The Climb"></a><br><b>The Climb</b>: 50 years of the PDB and the Nobel Prizes on the way, a film of 3 min 19 s.</td><td width="33%" valign="top"><a href="https://github.com/N283T/zdepict-artwork/releases/download/pdb-dots-films/odd-dots.mp4"><img src="artwork/odd-dots.jpg" alt="Odd Dots"></a><br><b>Odd Dots</b>: seven odd questions about the archive, a film of 2 min 37 s.</td><td width="33%" valign="top"><a href="https://github.com/N283T/zdepict-artwork/releases/download/pdb-dots-films/from-scratch.mp4"><img src="artwork/from-scratch.jpg" alt="From Scratch"></a><br><b>From Scratch</b>: the story of designed proteins, a film of 2 min 20 s.</td></tr>
 </table>
