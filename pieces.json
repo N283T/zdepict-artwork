@@ -942,6 +942,16 @@
   "source": "om.html",
   "width": 800
  },
+ "omikuji-en": {
+  "film": true,
+  "height": 1000,
+  "loop": true,
+  "original": "omikuji-en.mp4",
+  "release": "omikuji-2027",
+  "seconds": 4.0,
+  "source": "om-en.html",
+  "width": 800
+ },
  "omikuji-slips": {
   "height": 3100,
   "original": "omikuji-slips.png",
